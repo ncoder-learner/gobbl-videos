@@ -1,0 +1,15 @@
+import json
+L=[]
+def a(s,cap=None,gap=.05,speed=1.28,**fx):L.append(dict(say=s,cap=cap or s,gap=gap,speed=speed,fx=fx))
+a("What if an octopus drank only espresso?!","What if an octopus drank ONLY espresso?!",gap=.08,range=1.7,shift=1.12,contour=[[0,1.1],[.45,1],[1,1.38]],emph={"3":[1.1,1.12,1.15],"5":[1.35,1.3,1.35]})
+a("An octopus has three hearts!","An octopus has THREE hearts!",speed=1.2,range=1.5,shift=1.05,emph={"3":[1.35,1.25,1.3]})
+a("So that's three hearts, on caffeine!","So that's three hearts, on CAFFEINE!",gap=.04,range=1.6,shift=1.12,contour=[[0,1],[1,1.25]],emph={"5":[1.2,1.25,1.3]},drive=.2)
+a("It's working eight jobs at once!","It's working EIGHT jobs at once!",gap=.02,speed=1.22,range=1.6,shift=1.18,contour=[[0,1],[1,1.25]],drive=.35)
+a("Now it's vibrating!","Now it's VIBRATING!",gap=.02,range=1.6,shift=1.26,contour=[[0,1],[1,1.3]],drive=.6)
+a("It's on the ceiling!","It's on the CEILING!",gap=.02,range=1.6,shift=1.33,contour=[[0,1],[1,1.3]],drive=.85)
+a("Now it can hear colors!","Now it can hear COLORS!",gap=0,range=1.5,shift=1.4,contour=[[0,1],[1,1.35]],emph={"4":[1.4,1.2,1.3]},drive=.95,gain=1.08)
+L.append(dict(hold=.5))
+a("And then, the coffee ran out.",gap=.22,speed=1.05,range=.9,shift=.93)
+a("Depresso.","DEPRESSO.",gap=0,speed=.88,range=.6,shift=.84)
+L.append(dict(hold=1.25))
+json.dump(dict(voice="am_fenrir",speed=1.28,lead=0.0,tail=.05,lines=L,music=dict(kind="pizz",bpm=150,gain=.45,chords=[[62,65,69],[60,64,67],[58,62,65],[57,61,64]],mute=[[7,10]]),sfx=[["pop",0,0,.01]]),open('d1226-octopus/spec.json','w'))

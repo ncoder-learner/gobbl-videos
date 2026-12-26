@@ -112,6 +112,38 @@
   "shares": 1
  },
  {
+  "date": "2026-12-26",
+  "format": "quiz",
+  "idea": "3 straight cuts, 1 donut, most pieces is 9",
+  "hook": "3 cuts 1 donut",
+  "folder": "d1226-donutcuts",
+  "posted": "instagram 16:10",
+  "sources": [
+   "https://mathworld.wolfram.com/TorusCutting.html",
+   "own computation for the flat case"
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "format": "what if",
+  "idea": "Octopus drank only espresso, ends on depresso",
+  "hook": "What if an octopus drank ONLY espresso?!",
+  "folder": "d1226-octopus",
+  "posted": "instagram 18:30",
+  "sources": [
+   "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/"
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "format": "skit",
+  "idea": "Dog and cat: friend who is not hungry eats everything, then the dog",
+  "hook": "Do you want FRIES?!",
+  "folder": "d1226-nothungry",
+  "posted": "instagram 20:45",
+  "sources": []
+ },
+ {
   "date": null,
   "format": "rejected idea",
   "idea": "cow ate only motor oil"
