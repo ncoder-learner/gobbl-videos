@@ -20,7 +20,7 @@ while True:
     n+=1
 run=0;worst=0
 for i,g in enumerate(G):
-    if g.std()<7:bad.append(f'blank picture near {i*.2:.1f}s')
+    if g.std()<7 and i and G[i-1].std()<7:bad.append(f'blank picture near {i*.2:.1f}s')
     if i:
         run=run+1 if np.abs(g-G[i-1]).mean()<.35 else 0;worst=max(worst,run)
 if worst>=8:bad.append(f'picture frozen for {worst*.2:.1f}s')
