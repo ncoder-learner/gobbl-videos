@@ -32,8 +32,9 @@ for x,y in zip(L,L[1:]):
     if not y['words'] and y['s']<5 and y['e']-y['s']>1.05:bad.append('silent wait inside the first 5 seconds')
 sp.run(['ffmpeg','-y','-v','error','-i',F,'-ar','16000','-ac','1','/tmp/qa.wav'],check=True)
 h=sp.run(['python3','asr/chk.py','/tmp/qa.wav'],capture_output=True,text=True).stdout.split('FULL:')[-1]
+NW={w:str(i) for i,w in enumerate('zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty'.split())}
 nz=lambda s:re.sub(r'[^a-z0-9 ]','',s.lower().replace('-',' ')).split()
-want=nz(' '.join(z['w'] for l in say for z in l['words']));got=nz(h);r=difflib.SequenceMatcher(None,want,got).ratio()
+want=[NW.get(q,q) for q in nz(' '.join(z['w'] for l in say for z in l['words']))];got=[NW.get(q,q) for q in nz(h)];r=difflib.SequenceMatcher(None,want,got).ratio()
 print('heard:',h.strip());print(f'{dur:.1f}s {mb:.0f}MB {I}LUFS peak {P} speech match {r:.2f}')
 if r<.72:bad.append(f'speech match only {r:.2f}, voice is not clear over the music')
 elif r<.88:warn.append('some words misheard, check them against the captions')
