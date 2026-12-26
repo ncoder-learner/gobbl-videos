@@ -1,0 +1,68 @@
+# Gobbl daily videos: rulebook
+
+Goal: more views per video on Instagram `gobblofficial` and the Gobbl YouTube channel. Quality beats quantity. Two good videos beat three with a bad one.
+
+## Setup
+`bash setup.sh` installs everything. Then work in a new folder at the repo root for each video, named `dMMDD-name`. Folders must sit at the root because pages load `../kit/assets`.
+
+## Formats, ranked by real Instagram views, Dec 23 to 26 2026
+| Format | Views | Notes |
+|---|---|---|
+| Quiz, which one has more food | 1662 to 2050 | best early hold on round 1, almost no shares |
+| Count up, donuts in a coffee | 1920 | 36% skip, 32 likes |
+| Skit, dog and cat | 1755 | 37% skip |
+| What if an animal ate ONLY a food | 1407 to 1641 | the most shares, 7 to 10 on two of them |
+| Debate, delete one food | 236 to 1503 | only works on a holiday or timely topic |
+| Bait and switch elevator | 520 | flopped |
+| True story hippo | 220 | flopped, 47% skip |
+| App story, app demo, dev humor | 150 to 250 | do not make |
+Each day: one quiz or count up, one what if animal, one skit or a second try of whatever leads this week. Check `history.json` and never repeat an idea, animal, food pair or hook.
+
+## Script rules from Neal
+- Frame 1 and the first line must be something crazy that stops a scroll. The first word starts at 0.0 seconds.
+- Every sentence answers the one before it and opens a new question.
+- Never give away the ending in the hook or the caption.
+- Fast. No silent wait in the first 5 seconds. In a quiz the voice talks over the timer in round 1. Something new on screen every 1.2 seconds.
+- Real emotion in the voice: shock, laughing, deadpan. Flat reads were rejected.
+- Food related. Gobbl appears for 2 seconds at most near the end, as a joke rating out of 10. Never an ad.
+- End so it loops into the first frame, or on something a person would send to one specific friend.
+- 12 to 25 seconds.
+- Quiz: start with the hardest puzzle. The Part 3 graph lost half its viewers in the first 7 seconds because it opened with an easy pizza question and a silent timer.
+- What if: one real animal fact in the middle, then escalate to chaos, then a pun or reveal nobody expects. Neal rejected endings he had already seen elsewhere, such as cow turning into cowaski.
+
+## Never
+- Unrelated optical illusions, green dot videos, weight loss, calorie targets, dieting, health claims for Gobbl.
+- Real people, faces, copyrighted characters, brand logos, song lyrics, other people's footage. Naming a food brand in a true fact is fine.
+- Any number or fact not checked with a web search today. Put the source link in history.json.
+- Anything that tells people to feed a real animal something harmful. Animals are cartoons, and add a short line in the caption when the food is toxic to that pet.
+- Mass produced copies. Each video needs its own setting, colors, characters, camera and music. YouTube treats near identical AI videos as spam.
+
+## How to build one
+Best examples to copy the structure from, not the content:
+- `v10` poodle what if, 3D character, chaos, voice acting. `v8` flamingo.
+- `v11` donut count up with physics. `v13` two character skit.
+- `v12` quiz in 2D: `scene.js` + `kit/render.py`. `v14` elevator plus real Gobbl screens in `v14/ui`.
+Steps for folder D:
+1. Write `D/mkspec.py`, which writes `D/spec.json`. Voice am_fenrir, speed 1.15 to 1.3, `fx` for acting: range, shift, contour, emph, drive, gain.
+2. `python3 kit/audio.py D/spec.json tts D` makes voice.wav, mix.wav, timing.json.
+3. `python3 asr/chk.py D/voice.wav`. If a word is misheard, respell or reword it and run again.
+4. `D/main.js` draws with `kit/lib3d.js`, `D/ov.js` draws captions, `D/page.html` loads both. Expose `window.draw(t)`.
+5. `D/sfx.py` writes `D/final.wav`: music, plus an effect on every cut and action. Voice stays clearly loudest. Never reuse the same track two days in a row.
+6. Stills: `python3 kit/shoot3d.py D s 0,1.2,3` or `python3 kit/render.py D/scene.js D --stills 0,1.2,3`. LOOK at them. Check at least 15 moments. Fix clipped text, empty backgrounds, ugly hands, captions over the subject.
+7. `bash finish.sh D "Output name"` renders, joins and runs the quality gate. Run it in the foreground in pieces under 10 minutes, or in the background while polling the log.
+8. Look at `D/sheet.jpg`. A PASS from the script is not enough. Ask: would a stranger stop on frame 1? Is every second doing something? If not, fix it or drop the video.
+
+## Captions
+Instagram: one curious line that does not spoil it, a blank line, a "send this to the friend who" line that fits, a blank line, 5 hashtags ending in #gobbl. YouTube title under 90 characters, curious, ends with #shorts. No em dashes. No parentheses.
+
+## Posting with Buffer
+Organization `6b30401de25ec2b7dc9ac8f7`. Instagram channel `6b30405201be4a856c10af0b`. YouTube channel `6b30407001be4a856c10b054`.
+1. Copy the finished file to `/mnt/user-data/outputs/`, run `sync` then `sha256sum` on it, and send it with Buffer `upload_client_file`. uploads.buffer.com is blocked from the shell.
+2. Instagram: `create_post`, mode customScheduled, schedulingType automatic, type reel, shouldShareToFeed true, isAiGenerated true. The voice is AI, and Instagram wants realistic AI audio labeled.
+3. Times in America/Phoenix, offset -07:00: 12:00, 15:30, 19:00.
+4. YouTube: ONLY ONE Short per 24 hours on the free plan. Send the strongest video of the day at 19:00, type short, categoryId 24, madeForKids false, privacy public. More than one fails.
+5. Free plan holds 10 waiting posts per channel. Before posting, list the posts for today so nothing is posted twice.
+6. Never buy credits, upgrade a plan, delete a post that is not from today's run, or post anywhere else.
+
+## Stats
+Metricool brand 9211071, metrics IGRE02 date, IGRE03 text, IGRE23 views, IGRE30 skip %, IGRE24 avg watch seconds, IGRE10 likes, IGRE07 comments, IGRE21 shares, IGRE12 saves. It updates about once a day. Good: under 35% skip and 1 share per 100 views.

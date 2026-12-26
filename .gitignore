@@ -1,0 +1,14 @@
+node_modules/
+tts/*.onnx
+tts/*.bin
+asr/sherpa*
+*.wav
+*.mp4
+bundle.js
+timing.js
+s[0-9][0-9].jpg
+still*.jpg
+sheet.jpg
+kit/_*.html
+kit/__pycache__/
+out/

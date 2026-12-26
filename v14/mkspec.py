@@ -1,0 +1,16 @@
+import json
+L=[]
+def a(s,cap=None,gap=.1,speed=1.12,**fx):L.append(dict(say=s,cap=cap or s,gap=gap,speed=speed,fx=fx))
+a("If your elevator starts falling, you have four seconds.",range=1.35,shift=1.0,emph={"4":[1.2,1.15,1.25],"7":[1.25,1.15,1.25]},contour=[[0,1.08],[1,.95]],drive=.2,gap=.12)
+a("Do not jump!","DO NOT JUMP!",range=1.5,shift=1.12,emph={"1":[1.25,1.15,1.25]},drive=.9,gain=1.12,gap=.16)
+a("Get on the floor. Flat on your back.",range=1.4,shift=1.06,drive=.4,gap=.14)
+a("Cover your head!",range=1.4,shift=1.12,drive=.7,gain=1.08,gap=.1)
+L.append(dict(hold=.95))
+a("When the doors open,",speed=1.0,range=.9,shift=.96,gap=.1)
+a("walk to the grilled salmon.",speed=1.0,range=.9,shift=.95,gap=.14)
+a("Take a photo.",speed=1.0,range=.9,shift=.95,gap=.14)
+a("And give it an eight point seven.",speed=1.0,range=1.0,shift=.95,emph={"4":[1.15,1.05,1.1]},gap=.1)
+F=dict(range=1.5,shift=1.14,drive=.5,gain=1.08)
+for s in["Snap it!","Rate it!","Rank it!","Make your friends fight about it!","Then find the next one!","Gobble!","Get it on Google Play!"]:a(s,s.replace("Gobble","Gobbl"),speed=1.2,**F)
+a("Also, elevators have brakes. You're fine.",speed=1.12,range=.9,shift=.98,gap=.02)
+json.dump(dict(voice="am_fenrir",speed=1.12,lead=0.0,tail=.3,lines=L,music=dict(kind="pizz",bpm=126,gain=0.0,chords=[[60,64,67]],mute=[[0,16]]),sfx=[["pop",0,0,.001]]),open('v14/spec.json','w'))

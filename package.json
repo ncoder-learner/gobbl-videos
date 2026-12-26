@@ -1,0 +1,9 @@
+{
+ "name": "gobbl-videos",
+ "private": true,
+ "dependencies": {
+  "three": "0.188.0",
+  "esbuild": "0.28.2",
+  "cannon-es": "0.20.0"
+ }
+}
