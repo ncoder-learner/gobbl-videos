@@ -8,8 +8,9 @@ if [ ! -x /usr/bin/google-chrome ]; then
   python3 -m playwright install --with-deps chromium
   ln -sf "$(find ~/.cache/ms-playwright -name chrome -type f | head -1)" /usr/bin/google-chrome
 fi
+mkdir -p tts asr out
 B=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
 [ -s tts/kokoro-v1.0.onnx ] || curl -fsSL -o tts/kokoro-v1.0.onnx $B/kokoro-v1.0.onnx
 [ -s tts/voices-v1.0.bin ] || curl -fsSL -o tts/voices-v1.0.bin $B/voices-v1.0.bin
 [ -d asr/sherpa-onnx-whisper-base.en ] || curl -fsSL https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-base.en.tar.bz2 | tar xj -C asr
-mkdir -p out; echo SETUP OK
+echo SETUP OK
