@@ -8,7 +8,7 @@ Goal: more views per video on Instagram `gobblofficial` and the Gobbl YouTube ch
 ## Formats, ranked by real Instagram views, Dec 23 to 26 2026
 | Format | Views | Notes |
 |---|---|---|
-| Quiz, cutting puzzle, 3 cuts 1 donut | 3500 in under 2 hours, Dec 26 | BEST SO FAR. One food, one impossible sounding question, timer. Example `d1226-donutcuts` |
+| Quiz, cutting puzzle, 3 cuts 1 donut | 13000 in about 5 hours, Dec 26 | BEST SO FAR. One food, one impossible sounding question, timer. Example `d1226-donutcuts` |
 | Quiz, which one has more food | 1662 to 2050 | best early hold on round 1, almost no shares |
 | Count up, donuts in a coffee | 1920 | 36% skip, 32 likes |
 | Skit, dog and cat | 1755 | 37% skip |

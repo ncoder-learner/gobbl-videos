@@ -122,8 +122,8 @@
    "https://mathworld.wolfram.com/TorusCutting.html",
    "own computation for the flat case"
   ],
-  "ig_views": 3500,
-  "note": "Reported by Neal at 18:04 the same day, under 2 hours after posting. Best reel so far."
+  "ig_views": 13000,
+  "note": "Reported by Neal: 3500 at 18:04, 13000 at 21:26 the same day and still climbing. Best reel so far."
  },
  {
   "date": "2026-12-26",
@@ -165,6 +165,18 @@
   "posted": "instagram 19:40",
   "sources": [],
   "note": "Neal asked to test a 3 second reel. The quality gate fails it on length by design."
+ },
+ {
+  "date": "2026-12-26",
+  "format": "quiz",
+  "idea": "1 straight cut, 1 croissant, 3 pieces, 2 cuts 6. Ends unanswered on 3 cuts, answer 10",
+  "hook": "Cut this croissant only 1 TIME!",
+  "folder": "d1226-croissant",
+  "posted": "instagram about 21:30",
+  "sources": [
+   "https://proofwiki.org/wiki/Henry_Ernest_Dudeney/Modern_Puzzles/106_-_Dissecting_the_Moon/Solution",
+   "own computation"
+  ]
  },
  {
   "date": null,
