@@ -186,7 +186,7 @@
   "idea": "Pizza, 3 cuts 7 slices, 4 cuts 11. Ends unanswered on 5 cuts, answer 16",
   "hook": "You've been cutting pizza wrong!",
   "folder": "d1227-pizza",
-  "posted": "not posted yet. Upload to Buffer was blocked on Dec 27, video finished and sent to Neal",
+  "posted": "dropped, same answer as d1226-pizzacuts. Do not post it",
   "sources": [
    "https://en.wikipedia.org/wiki/Lazy_caterer%27s_sequence",
    "own computation, d1227-pizza/solve.py"
@@ -198,7 +198,7 @@
   "idea": "Chocolate bar of 24 squares always takes 23 snaps. Ends unanswered on fewest knife cuts when stacking, answer 5",
   "hook": "This chocolate bar breaks everyone's brain!",
   "folder": "d1227-choco",
-  "posted": "not posted yet. Upload to Buffer was blocked on Dec 27, video finished and sent to Neal",
+  "posted": "instagram 19:00",
   "sources": [
    "https://www.cut-the-knot.org/proofs/chocolad.shtml",
    "own proof: a cut at most doubles the pieces, 4 cuts give 16, so 5 is the least, and 2 cuts on the 4 side plus 3 on the 6 side does it"
@@ -210,12 +210,25 @@
   "idea": "Hamster ate only popcorn, ends on pop star",
   "hook": "What if a hamster ate ONLY popcorn?!",
   "folder": "d1227-hamster",
-  "posted": "not posted yet. Upload to Buffer was blocked on Dec 27, video finished and sent to Neal",
+  "posted": "instagram 15:30",
   "sources": [
    "https://www.merckvetmanual.com/all-other-pets/hamsters/description-and-physical-characteristics-of-hamsters",
    "https://www.nationalgeographic.com/animals/article/cheek-pouches-stuffed-animals-news",
    "https://www.scientificamerican.com/article/explore-the-pop-in-popcorn"
   ]
+ },
+ {
+  "date": "2026-12-27",
+  "format": "quiz",
+  "idea": "4 cuts, 1 pizza, 8 is wrong, 11, then 16 by stacking",
+  "hook": "Cut this pizza with only 4 cuts!",
+  "folder": "d1226-pizzacuts",
+  "posted": "instagram 09:22, youtube 19:00",
+  "sources": [
+   "https://mathworld.wolfram.com/CircleDivisionbyLines.html",
+   "own computation"
+  ],
+  "note": "Copies the donut shape: wrong answer, right answer, then a bigger answer. Compare it with the croissant and chocolate, which end on a question."
  },
  {
   "date": null,
