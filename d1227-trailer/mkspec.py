@@ -1,0 +1,16 @@
+import json
+L=[]
+def a(s,cap=None,gap=.3,speed=1.0,**fx):L.append(dict(say=s,cap=cap or s,gap=gap,speed=speed,fx={**dict(range=1.25,shift=.97,contour=[[0,1.05],[1,.9]]),**fx}))
+def hold(x):L.append(dict(hold=x))
+a("One slice left.",gap=.32)
+a("Four friends.",gap=.28)
+a("No mercy.",gap=.3)
+a("They said they were full.",gap=.22,speed=1.05)
+a("They lied!",gap=.12,range=1.5,shift=1.04,drive=.5)
+hold(1.7)
+a("Trust no one.",gap=.3)
+a("Not even grandma!",gap=.35,range=1.5,shift=1.03,emph={"2":[1.2,1.05,1.2]},drive=.4)
+a("The Last Slice.",gap=.4,speed=.88)
+a("Rated nine point eight. On Gobbl.","Rated 9.8. On Gobbl.",gap=.3,speed=1.05)
+L.append(dict(say="Wait. Who took the slice?!",cap="Wait. Who TOOK the slice?!",voice="af_bella",gap=0,speed=1.12,fx=dict(range=1.6,shift=1.08,contour=[[0,1],[1,1.35]])))
+json.dump(dict(voice="am_onyx",speed=1.0,lead=0.0,tail=.55,lines=L,music=dict(kind="pizz",bpm=90,gain=0,chords=[[50,53,57]]),sfx=[["tick",0,0,.001]]),open('d1227-trailer/spec.json','w'))

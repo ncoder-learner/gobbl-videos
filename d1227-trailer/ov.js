@@ -1,0 +1,11 @@
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),p=(t,s,d)=>cl((t-s)/d),$=s=>document.querySelector(s),LL=TM.lines;
+{const c=document.createElement('canvas');c.width=c.height=360;const x=c.getContext('2d'),d=x.createImageData(360,360);let q=77;for(let i=0;i<d.data.length;i+=4){q=(q*16807)%2147483647;const v=q%256;d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=255}x.putImageData(d,0,0);$('#gn').style.backgroundImage=`url(${c.toDataURL()})`}
+window.overlay=(t,o)=>{const f=Math.round(t*30);$('#gn').style.backgroundPosition=`${(f*137)%360}px ${(f*211)%360}px`;
+ const li=LL.findIndex((l,i)=>l.words.length&&t>=l.s-.03&&t<l.e+.14),hide=t>=o.ZD&&t<o.RT;let h='';if(li>=0&&!hide){const W=LL[li].words;let g=[],q=[],n=W.length==3?3:2;if(li==3)n=3;if(li==9)n=2;W.forEach(x=>{q.push(x);if(q.length==n||/[.!?]$/.test(x.w)){g.push(q);q=[]}});if(q.length)g.push(q);let c=g[0];for(const x of g)if(t>=x[0].s-.03)c=x;const a=t-c[0].s+.03;h=`<div style="transform:scale(${(1+.05*a+.25*Math.exp(-a*18)).toFixed(4)});opacity:${li?p(a,0,.06):1}">`+c.map(x=>x.w.toUpperCase()).join(' ')+'</div>'}
+ const C=$('#cap');if(C.innerHTML!=h)C.innerHTML=h;
+ const on=t>=o.ZD&&t<o.RT,a=t-LL[8].s;$('#ti').style.display=on&&a>-.05?'block':'none';$('#ti').style.transform=`scale(${1+.5*Math.exp(-Math.max(0,a)*9)+.03*a})`;$('#t2').style.opacity=t>=LL[8].words[2].s-.05?1:0;const a2=Math.max(0,t-LL[8].words[2].s+.05);$('#t2').style.transform=`scale(${1+.6*Math.exp(-a2*14)})`;
+ $('#rt').style.display=t>=o.RT&&t<o.ST?'block':'none';$('#n').textContent=t>=LL[9].words[1].s-.05?'9.8':'?';
+ const cut=[LL[1].s-.12,LL[4].s-.06,...o.MC.slice(0,4),LL[7].words[2].s-.05,LL[8].s-.03,LL[8].words[2].s-.05];let fl=0;cut.forEach((q,i)=>{const b=t-q;if(b>=0)fl=Math.max(fl,(i==1||i>5?.6:.28)*Math.exp(-b*20))});$('#fl').style.opacity=fl;
+ let fr=0;[0,LL[1].s,LL[4].s,LL[7].words[2].s,LL[8].words[2].s].forEach(q=>{const b=t-q;if(b>=0)fr=Math.max(fr,Math.exp(-b*3.2))});$('#fr').style.opacity=t>=o.RT?0:fr;
+ // hard cuts to black between lines, as trailers do
+ let bk=0;for(const i of[0,1,2,3,6,7]){const b=LL[i].e+.1;if(t>=b&&t<LL[i+1].s-.13)bk=Math.max(bk,p(t,b,.05))}if(t>o.RT-.16&&t<o.RT)bk=1;if(t>o.ST-.12&&t<o.ST)bk=1;$('#bk').style.opacity=bk}

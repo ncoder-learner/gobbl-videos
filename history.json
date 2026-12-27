@@ -243,6 +243,18 @@
   "note": "New format test. Gobbl appears only as a 2.5 second joke post before the twist. Neal rejected a first idea about the brain deleting your dinner as too product focused from the start."
  },
  {
+  "date": "2026-12-27",
+  "format": "fake movie trailer",
+  "idea": "The Last Slice, epic trailer for the last slice of pizza. Bear, raccoon, bunny, grandma. Grandma took it, sauce on her face",
+  "hook": "One slice left.",
+  "folder": "d1227-trailer",
+  "posted": "instagram 13:18, youtube 13:23 through Metricool",
+  "sources": [
+   "original story, no facts claimed"
+  ],
+  "note": "New format test, asked for by Neal: cinematic and dramatic for no reason. Gobbl is the rating card, Rated 9.8 on Gobbl. Narrator voice am_onyx, original score in sfx.py."
+ },
+ {
   "date": null,
   "format": "rejected idea",
   "idea": "cow ate only motor oil"
