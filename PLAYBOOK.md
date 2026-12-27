@@ -31,6 +31,8 @@ Each day: one quiz or count up, one what if animal, one skit or a second try of 
 - Quiz: start with the hardest puzzle. The Part 3 graph lost half its viewers in the first 7 seconds because it opened with an easy pizza question and a silent timer.
 - What if: one real animal fact in the middle, then escalate to chaos, then a pun or reveal nobody expects. Neal rejected endings he had already seen elsewhere, such as cow turning into cowaski.
 
+- Quiz engagement fix, Dec 26: four quizzes got 1662 to 3500 views but 0 comments and at most 21 likes each, because the video answers everything. Keep the fast first answer, then END on one last question that is not answered in the video. The last spoken line asks people to comment their number. The caption repeats that question. Give Neal the correct answer and a short proof in the final summary so he can reply to guesses. The unanswered question must have a real, checked answer.
+
 ## Never
 - Unrelated optical illusions, green dot videos, weight loss, calorie targets, dieting, health claims for Gobbl.
 - Real people, faces, copyrighted characters, brand logos, song lyrics, other people's footage. Naming a food brand in a true fact is fine.
