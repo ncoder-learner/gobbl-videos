@@ -1,0 +1,16 @@
+import json
+L=[]
+def dog(s,cap=None,gap=.06,speed=1.25,**fx):L.append(dict(say=s,cap=cap or s,gap=gap,speed=speed,fx={**dict(range=1.5,shift=1.15,contour=[[0,1],[1,1.25]],drive=.9,gain=1.08),**fx}))
+def cat(s,cap=None,gap=.1,speed=1.1,**fx):L.append(dict(say=s,cap=cap or s,gap=gap,speed=speed,voice='af_bella',fx={**dict(range=.6,shift=.97,contour=[[0,1.02],[1,.92]],gain=1.05),**fx}))
+dog("This attack can destroy a planet!","This attack can DESTROY a PLANET!",emph={"3":[1.3,1.2,1.25]})
+cat("Okay.")
+dog("It took me nine years to learn!","It took me NINE YEARS to learn!",shift=1.22)
+cat("Cool.")
+dog("Any last words?!","Any LAST WORDS?!",shift=1.28)
+cat("Is that grape?",gap=.16)
+dog("Purple doom blast!","PURPLE DOOM BLAST!",shift=1.3,speed=1.05,drive=1.4,gain=1.2,gap=.0)
+L.append(dict(hold=1.35))
+cat("Yep. Grape.",gap=.05)
+L.append(dict(hold=.95))
+cat("Do it again.",gap=.1)
+json.dump(dict(voice="am_fenrir",speed=1.25,lead=0.0,tail=.05,lines=L,music=dict(kind="pizz",bpm=150,gain=.34,chords=[[50,53,57],[46,50,53],[48,52,55],[45,49,52]],mute=[[7,8]]),sfx=[["pop",0,0,.01]]),open('d1226-purple/spec.json','w'))
