@@ -1,0 +1,16 @@
+import json
+L=[]
+def a(s,cap=None,gap=.05,speed=1.26,**fx):L.append(dict(say=s,cap=cap or s,gap=gap,speed=speed,fx=fx))
+a("What if a hamster ate only popcorn?!","What if a hamster ate ONLY popcorn?!",gap=.08,range=1.7,shift=1.12,contour=[[0,1.1],[.45,1],[1,1.38]],emph={"3":[1.15,1.15,1.15],"5":[1.35,1.3,1.35]})
+a("Hamster cheeks stretch back to their shoulders!","Hamster cheeks stretch back to their SHOULDERS!",speed=1.22,range=1.5,shift=1.06,emph={"6":[1.2,1.25,1.3]})
+a("So it eats the whole bucket!","So it eats the WHOLE BUCKET!",gap=.14,range=1.6,shift=1.16,contour=[[0,1],[1,1.25]],emph={"4":[1.3,1.2,1.25]},drive=.25)
+a("But some kernels never popped.",gap=.16,speed=1.1,range=1.0,shift=.9)
+a("And now it's sitting in the sun!","And now it's sitting in the SUN!",gap=.02,range=1.6,shift=1.18,contour=[[0,1],[1,1.3]],drive=.35)
+a("It's popping!","It's POPPING!",gap=.02,range=1.6,shift=1.28,contour=[[0,1],[1,1.3]],drive=.7)
+a("It's flying!","It's FLYING!",gap=.02,range=1.6,shift=1.35,contour=[[0,1],[1,1.3]],drive=.85)
+a("Now it's raining popcorn on the whole city!","Now it's RAINING popcorn on the whole CITY!",gap=0,speed=1.17,range=1.5,shift=1.24,contour=[[0,1],[1,1.3]],emph={"7":[1.35,1.2,1.3]},drive=.4,gain=1.06)
+L.append(dict(hold=.4))
+a("And that's how it became,","And that's how it became...",gap=.2,speed=1.08,range=.95,shift=.93)
+a("a pop star.","A POP STAR.",gap=0,speed=.92,range=1.3,shift=1.04,emph={"1":[1.2,1.1,1.2]})
+L.append(dict(hold=1.35))
+json.dump(dict(voice="am_fenrir",speed=1.26,lead=0.0,tail=.05,lines=L,music=dict(kind="pizz",bpm=144,gain=.45,chords=[[60,64,67],[65,69,72],[62,65,69],[67,71,74]],mute=[[3,3],[8,9]]),sfx=[["pop",0,0,.01]]),open('d1227-hamster/spec.json','w'))
