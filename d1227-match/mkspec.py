@@ -1,0 +1,15 @@
+import json
+L=[]
+def a(s,cap=None,gap=.07,speed=1.22,**fx):L.append(dict(say=s,cap=cap or s,gap=gap,speed=speed,fx={**dict(range=1.55,shift=1.08,contour=[[0,1.05],[1,1.15]]),**fx}))
+a("Your best friend is about to fail this test!","Your BEST FRIEND is about to FAIL this test!",emph={"6":[1.25,1.2,1.3]},drive=.4)
+a("Pick your last meal ever!","Pick your LAST MEAL ever!",shift=1.1)
+a("Pizza! Sushi! Tacos! Or steak!","PIZZA! SUSHI! TACOS! Or STEAK!",speed=1.12,shift=1.12,drive=.3)
+a("Don't say it out loud.",gap=.12,range=1.1,shift=.95,gain=.9,contour=[[0,1],[1,.95]])
+a("Now guess what your best friend picked!","Now GUESS what your best friend picked!",shift=1.1)
+a("Locked in?","LOCKED IN?",gap=.05,contour=[[0,1],[1,1.35]])
+L.append(dict(hold=.8))
+a("He guessed sushi.","He guessed SUSHI.",gap=.12,range=1.25,shift=1.0)
+a("She said steak?!","She said STEAK?!",gap=.2,speed=1.1,range=1.75,shift=1.22,emph={"2":[1.35,1.2,1.3]},drive=.6)
+a("Ten years of friendship. Gone.",gap=.16,speed=1.08,range=1.1,shift=.92,contour=[[0,1.02],[1,.88]])
+a("Send this to a friend and see if you match!","SEND THIS to a friend and see if you MATCH!",gap=0,shift=1.12)
+json.dump(dict(voice="am_fenrir",speed=1.22,lead=0.0,tail=.25,lines=L,music=dict(kind="pizz",bpm=144,gain=.38,chords=[[60,64,67],[65,69,72],[67,71,74],[60,64,67]],mute=[[3,3],[6,9]]),sfx=[["pop",0,0,.01]]),open('d1227-match/spec.json','w'))
