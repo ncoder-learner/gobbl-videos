@@ -8,6 +8,7 @@ Goal: more views per video on Instagram `gobblofficial` and the Gobbl YouTube ch
 ## Formats, ranked by real Instagram views, Dec 23 to 26 2026
 | Format | Views | Notes |
 |---|---|---|
+| Quiz, cutting puzzle, 3 cuts 1 donut | 3500 in under 2 hours, Dec 26 | BEST SO FAR. One food, one impossible sounding question, timer. Example `d1226-donutcuts` |
 | Quiz, which one has more food | 1662 to 2050 | best early hold on round 1, almost no shares |
 | Count up, donuts in a coffee | 1920 | 36% skip, 32 likes |
 | Skit, dog and cat | 1755 | 37% skip |
@@ -16,7 +17,7 @@ Goal: more views per video on Instagram `gobblofficial` and the Gobbl YouTube ch
 | Bait and switch elevator | 520 | flopped |
 | True story hippo | 220 | flopped, 47% skip |
 | App story, app demo, dev humor | 150 to 250 | do not make |
-Each day: one quiz or count up, one what if animal, one skit or a second try of whatever leads this week. Check `history.json` and never repeat an idea, animal, food pair or hook.
+Each day: one quiz or count up, one what if animal, one skit or a second try of whatever leads this week. While the cutting puzzle leads, make the daily quiz a new puzzle in that style: a different food and a different question, with the answer proven by your own computation and a source. Never the same donut puzzle again. Check `history.json` and never repeat an idea, animal, food pair or hook.
 
 ## Script rules from Neal
 - Frame 1 and the first line must be something crazy that stops a scroll. The first word starts at 0.0 seconds.
