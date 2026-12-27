@@ -181,6 +181,43 @@
   "note": "Neal, Dec 26 at 22:42, about 70 minutes in. Public page: 12 likes, 0 comments visible."
  },
  {
+  "date": "2026-12-27",
+  "format": "quiz",
+  "idea": "Pizza, 3 cuts 7 slices, 4 cuts 11. Ends unanswered on 5 cuts, answer 16",
+  "hook": "You've been cutting pizza wrong!",
+  "folder": "d1227-pizza",
+  "posted": "not posted yet. Upload to Buffer was blocked on Dec 27, video finished and sent to Neal",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lazy_caterer%27s_sequence",
+   "own computation, d1227-pizza/solve.py"
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "format": "quiz",
+  "idea": "Chocolate bar of 24 squares always takes 23 snaps. Ends unanswered on fewest knife cuts when stacking, answer 5",
+  "hook": "This chocolate bar breaks everyone's brain!",
+  "folder": "d1227-choco",
+  "posted": "not posted yet. Upload to Buffer was blocked on Dec 27, video finished and sent to Neal",
+  "sources": [
+   "https://www.cut-the-knot.org/proofs/chocolad.shtml",
+   "own proof: a cut at most doubles the pieces, 4 cuts give 16, so 5 is the least, and 2 cuts on the 4 side plus 3 on the 6 side does it"
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "format": "what if",
+  "idea": "Hamster ate only popcorn, ends on pop star",
+  "hook": "What if a hamster ate ONLY popcorn?!",
+  "folder": "d1227-hamster",
+  "posted": "not posted yet. Upload to Buffer was blocked on Dec 27, video finished and sent to Neal",
+  "sources": [
+   "https://www.merckvetmanual.com/all-other-pets/hamsters/description-and-physical-characteristics-of-hamsters",
+   "https://www.nationalgeographic.com/animals/article/cheek-pouches-stuffed-animals-news",
+   "https://www.scientificamerican.com/article/explore-the-pop-in-popcorn"
+  ]
+ },
+ {
   "date": null,
   "format": "rejected idea",
   "idea": "cow ate only motor oil"
