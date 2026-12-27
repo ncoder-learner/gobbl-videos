@@ -16,8 +16,14 @@ Goal: more views per video on Instagram `gobblofficial` and the Gobbl YouTube ch
 | Debate, delete one food | 236 to 1503 | only works on a holiday or timely topic |
 | Bait and switch elevator | 520 | flopped |
 | True story hippo | 220 | flopped, 47% skip |
-| App story, app demo, dev humor | 150 to 250 | do not make |
-Each day while the cutting puzzle leads: TWO puzzles in that style with different foods and different questions, posted at 12:00 and 19:00, plus one what if animal or skit at 15:30. When a puzzle in this style gets under 1500 views after a full day, go back to one quiz or count up, one what if animal, one skit. While the cutting puzzle leads, make each daily quiz a new puzzle in that style: a different food and a different question, with the answer proven by your own computation and a source. Never the same donut puzzle again. Check `history.json` and never repeat an idea, animal, food pair or hook.
+| App story, app demo, dev humor | 150 to 250 | bad for views. Only make as the daily CONVERT video, with a story hook |
+## Daily mix, set by Neal on Dec 27: reach, bridge, convert. This replaces the old daily mix
+Goal is app users, not views. One of each per day.
+1. REACH, 12:00. Views only. New food puzzle in the donut style, or a trailer or mystery. Gobbl 2 seconds at most. Judge by views. Never the same puzzle twice, answer proven by own computation and a source.
+2. BRIDGE, 15:30. A food argument or taste test the viewer joins, and Gobbl is how it gets settled: a duel, a rating, two people scoring the same food. Real app screens from `v14/ui` for about a third of the video. Judge by comments, shares and profile visits.
+3. CONVERT, 19:00. Opens with a curious or honest story, never a feature list, then the app is on screen for most of the video and it ends with one clear action. Low views are expected. Judge by installs and link clicks. Only true claims, only real screens, never invented users, reviews, numbers or results. Say Android only until iPhone is live.
+Evidence: Food Simp got 92.6M views from animated talking food and an estimated 8,000 monthly downloads. Sortd got 10K downloads from 2.84M views with founder demos.
+Check `history.json` and never repeat an idea, animal, food pair or hook.
 
 ## Script rules from Neal
 - Frame 1 and the first line must be something crazy that stops a scroll. The first word starts at 0.0 seconds.
@@ -25,7 +31,7 @@ Each day while the cutting puzzle leads: TWO puzzles in that style with differen
 - Never give away the ending in the hook or the caption.
 - Fast. No silent wait in the first 5 seconds. In a quiz the voice talks over the timer in round 1. Something new on screen every 1.2 seconds.
 - Real emotion in the voice: shock, laughing, deadpan. Flat reads were rejected.
-- Food related. Gobbl appears for 2 seconds at most near the end, as a joke rating out of 10. Never an ad.
+- Food related. In reach videos Gobbl appears for 2 seconds at most near the end, as a joke rating out of 10. Bridge and convert videos follow the daily mix.
 - End so it loops into the first frame, or on something a person would send to one specific friend.
 - 12 to 25 seconds.
 - Quiz: start with the hardest puzzle. The Part 3 graph lost half its viewers in the first 7 seconds because it opened with an easy pizza question and a silent timer.
