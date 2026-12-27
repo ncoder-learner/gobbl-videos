@@ -267,6 +267,26 @@
   "note": "First BRIDGE video. Judge by shares and comments. No link and no app screens, because Taste Match is not live yet. Next ideas in this set: one of these foods ends friendships, and dog and cat split up over oysters."
  },
  {
+  "date": "2026-12-28",
+  "sources": [],
+  "format": "BRIDGE rate-along",
+  "idea": "Food safety lab: rate mushrooms, dark chocolate, ramen, oysters",
+  "hook": "One of these foods is about to END a friendship!",
+  "folder": "d1228-ends",
+  "posted": "SCHEDULED Dec 28: Instagram 12:00 (Buffer), YouTube 12:00 (Metricool). Slot taken.",
+  "note": "No app name, no link. Watch sends and comments with ratings."
+ },
+ {
+  "date": "2026-12-28",
+  "sources": [],
+  "format": "BRIDGE skit",
+  "idea": "Dog and cat split the couch over oysters",
+  "hook": "One question DESTROYED this friendship!",
+  "folder": "d1228-couch",
+  "posted": "SCHEDULED Dec 28: Instagram 19:00 (Buffer), YouTube 19:30 (Buffer). Slot taken. Only Instagram 15:30 is free on Dec 28: make one REACH video for it.",
+  "note": "Compare sends against d1228-ends."
+ },
+ {
   "date": null,
   "format": "rejected idea",
   "idea": "cow ate only motor oil"
