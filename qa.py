@@ -5,7 +5,7 @@ pr=json.loads(sp.run(['ffprobe','-v','error','-show_streams','-show_format','-of
 v=[s for s in pr['streams'] if s['codec_type']=='video'][0];a=[s for s in pr['streams'] if s['codec_type']=='audio'];dur=float(pr['format']['duration']);mb=int(pr['format']['size'])/1e6
 if (v['width'],v['height'])!=(1080,1920):bad.append('size is not 1080x1920')
 if not a:bad.append('no sound')
-if not 8<=dur<=35:bad.append(f'length {dur:.1f}s is outside 8 to 35')
+if not 4<=dur<=35:bad.append(f'length {dur:.1f}s is outside 4 to 35')
 if mb>90:bad.append(f'{mb:.0f} MB is too big')
 e=sp.run(['ffmpeg','-i',F,'-af','ebur128=peak=true','-f','null','-'],capture_output=True,text=True).stderr
 I=float(re.findall(r'I:\s+(-?[\d.]+) LUFS',e)[-1]);P=float(re.findall(r'Peak:\s+(-?[\d.]+) dBFS',e)[-1])

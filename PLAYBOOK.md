@@ -68,6 +68,13 @@ He said the reels feel cheap, the voice does not sound right, and everything is 
 6. New main format, from a Short his brother liked, youtube.com/shorts/3Dr3TowVe4U, 7.4M views in 4 days when checked: a group of friends in a disaster, one clueless friend who ruins it in deadpan, and everyone screams his name at the end. Ours is Doug, orange beanie, who eats something he should not. Always about food. Same friends every time: Max with the party hat or dark curly hair, Zoe with long dark hair, Doug. Never use the original channel's characters, names, scenes, lines or Roblox look.
 7. These scenes render slowly, up to 20 minutes. Run `finish.sh` in the background and wait for it.
 
+### Pace for skits, set by Neal on Dec 28 after the 16 second Doug cut. Overrides the 12 to 25 second length rule
+He said it still sounds AI, needs a faster pace, more things happening, more funny moments, about 4 seconds of fast stuff.
+- 4 to 6 seconds total. A new shot and a new gag every 0.3 to 0.7 seconds. No shot may only set something up.
+- At most 5 short spoken lines, 1 to 3 words each. Sound effects and pictures carry the joke. Less speech also hides the AI voice.
+- End on a blunt deadpan line after the biggest moment, then loop straight into frame 1.
+- Pattern: `d1229-doug5`. `d1229-doug` is the slow 16 second version he did not like, use it only for its characters and lighting.
+
 ## Script rules from Neal
 - Frame 1 and the first line must be something crazy that stops a scroll. The first word starts at 0.0 seconds.
 - Every sentence answers the one before it and opens a new question.
@@ -76,7 +83,7 @@ He said the reels feel cheap, the voice does not sound right, and everything is 
 - Real emotion in the voice: shock, laughing, deadpan. Flat reads were rejected.
 - Food related. In reach videos Gobbl appears for 2 seconds at most near the end, as a joke rating out of 10. Bridge and convert videos follow the daily mix.
 - End so it loops into the first frame, or on something a person would send to one specific friend.
-- 12 to 25 seconds.
+- 12 to 25 seconds for quizzes. Skits are 4 to 6 seconds.
 - Quiz: start with the hardest puzzle. The Part 3 graph lost half its viewers in the first 7 seconds because it opened with an easy pizza question and a silent timer.
 - What if: one real animal fact in the middle, then escalate to chaos, then a pun or reveal nobody expects. Neal rejected endings he had already seen elsewhere, such as cow turning into cowaski.
 
