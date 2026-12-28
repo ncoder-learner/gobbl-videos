@@ -58,6 +58,16 @@ Do this in every video:
 8. Berry reel `d1227-berry`, Neal's Instagram graph 3 hours after posting: about 91% left at 1 second, 77% at 2, 63% at 3, 55% at 4, 50% at 5, 45% at 7, 34% at the end. Meatball had 77, 57, 48, 31 and ended on 20. Two huge foods with one easy pick is the best hook measured so far. Use it as the default REACH opening, with a new question and new foods each time.
 9. Its weak spot is seconds 1 to 3, where 28 points left. That is right after the first answer: "Wrong! It's the banana! Strawberries lied to you!" runs from 1.1 to 3.0 with no open question. Likely cause, not proven. So: ask the next question within 1 second of every answer, no joke line after the first answer, and have the second pair on screen by 2.0 seconds. Save jokes for after second 6.
 
+## Look and voice, set by Neal on Dec 28. Overrides older style advice
+He said the reels feel cheap, the voice does not sound right, and everything is too cartoony. Applies to every new video:
+1. Voice: use `kit/st.py`, Supertonic, `say(text, sid, speed, steps)`. Voices 0 to 4 are women, 5 to 9 are men. Narrator 5, woman 1, Doug 6, until Neal picks others from the voice test. No pitch shifting, no `fx`, no Kokoro acting pass. Speed 1.0 to 1.2. Pattern: `d1229-doug/voice.py`, which also writes timing.json.
+2. Look: `d1229-doug` is the reference. Dark real rooms, one warm light, one cool light, soft blurred background, film grain, real materials. Human characters with small calm eyes. No googly eyes, no faces on food, no sunburst backgrounds, no confetti.
+3. Captions: plain white, 68px, up to 4 words, no thick outline, no bouncing.
+4. Sound: room tone, foley, low tension bed. No cartoon pops, boings or bells.
+5. Quizzes can stay, with realistic food in the same lighting instead of cartoon food.
+6. New main format, from a Short his brother liked, youtube.com/shorts/3Dr3TowVe4U, 7.4M views in 4 days when checked: a group of friends in a disaster, one clueless friend who ruins it in deadpan, and everyone screams his name at the end. Ours is Doug, orange beanie, who eats something he should not. Always about food. Same friends every time: Max with the party hat or dark curly hair, Zoe with long dark hair, Doug. Never use the original channel's characters, names, scenes, lines or Roblox look.
+7. These scenes render slowly, up to 20 minutes. Run `finish.sh` in the background and wait for it.
+
 ## Script rules from Neal
 - Frame 1 and the first line must be something crazy that stops a scroll. The first word starts at 0.0 seconds.
 - Every sentence answers the one before it and opens a new question.

@@ -318,10 +318,10 @@
   "sources": [],
   "format": "BRIDGE skit",
   "idea": "Dog and cat split the couch over oysters",
-  "hook": "One question DESTROYED this friendship!",
+  "hook": "Oysters. Love, or nope?",
   "folder": "d1228-couch",
   "posted": "SCHEDULED Dec 28: Instagram 19:00 (Buffer), YouTube 19:30 (Buffer). Slot taken. Only Instagram 15:30 is free on Dec 28. Both YouTube slots are taken that day.",
-  "note": "Compare sends against d1228-ends."
+  "note": "Opening redone Dec 28, now 8.5 seconds. Compare sends against d1228-ends."
  },
  {
   "date": "2026-12-27",
@@ -373,6 +373,16 @@
   ],
   "note": "No puzzle left open. Compare the first 3 seconds with d1227-melon and d1227-berry. Uploaded at 11:02 with Buffer upload_asset and a direct PUT, after Neal allowed uploads.buffer.com and said to try it. upload_client_file had failed 4 times with code -32021.",
   "caption": "Shh. One loud bite and it's over 🐉🤫\n\nSend this to the friend who opens snacks in the movie theater.\n\n#silentfoodchallenge #foodhumor #dragon #funnyanimation #gobbl"
+ },
+ {
+  "date": "2026-12-29",
+  "format": "REACH Doug skit",
+  "idea": "Cake with a timer, Doug eats the wire and then the timer",
+  "hook": "There's a bomb in my cake.",
+  "folder": "d1229-doug",
+  "posted": "SCHEDULED Instagram Dec 29 9:30 (Buffer). Slot taken. YouTube 9:30 is free.",
+  "sources": [],
+  "note": "First video in the new look with Supertonic voices. Compare its graph with d1227-berry."
  },
  {
   "date": null,

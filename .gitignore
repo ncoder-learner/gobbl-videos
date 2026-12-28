@@ -12,3 +12,4 @@ sheet.jpg
 kit/_*.html
 kit/__pycache__/
 out/
+tts/sherpa*

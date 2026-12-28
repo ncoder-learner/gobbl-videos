@@ -13,4 +13,5 @@ B=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
 [ -s tts/kokoro-v1.0.onnx ] || curl -fsSL -o tts/kokoro-v1.0.onnx $B/kokoro-v1.0.onnx
 [ -s tts/voices-v1.0.bin ] || curl -fsSL -o tts/voices-v1.0.bin $B/voices-v1.0.bin
 [ -d asr/sherpa-onnx-whisper-base.en ] || curl -fsSL https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-base.en.tar.bz2 | tar xj -C asr
+[ -d tts/sherpa-onnx-supertonic-tts-int8-2026-03-06 ] || curl -fsSL https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/sherpa-onnx-supertonic-tts-int8-2026-03-06.tar.bz2 | tar xj -C tts
 echo SETUP OK
