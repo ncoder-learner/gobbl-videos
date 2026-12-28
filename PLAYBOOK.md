@@ -18,7 +18,7 @@ Goal: more views per video on Instagram `gobblofficial` and the Gobbl YouTube ch
 | True story hippo | 220 | flopped, 47% skip |
 | App story, app demo, dev humor | 150 to 250 | bad for views. Only make as the daily CONVERT video, with a story hook |
 ## Daily schedule, set by Neal on Dec 27 at night. Overrides any older time or count in this file
-One run at about 4 AM Phoenix does the whole day: trend research, all videos, then uploads. Neal wakes up, taps Allow on each upload popup, and the whole day gets scheduled.
+One run at about 4 AM Phoenix does the whole day: trend research, all videos, then uploads and scheduling, all before Neal wakes up. On Dec 28 he agreed to this without an Allow tap. He gets every video in chat and can delete a post in Buffer before its time.
 - Instagram slots: 9:30, 12:30, 15:30, 19:00. Four videos, one per slot. A slot counts as taken if a post is already within 60 minutes of it. Make only as many videos as there are free slots.
 - YouTube: the best video through Buffer at 19:30, and at least 24 hours after the last Buffer YouTube post. The 9:30 video also goes to YouTube at 9:30 through Metricool, while fewer than 18 posts were published there this calendar month.
 - Mix while CONVERT is paused: 3 REACH and 1 BRIDGE.
@@ -97,12 +97,12 @@ Instagram: one curious line that does not spoil it, a blank line, a "send this t
 
 ## Posting with Buffer
 Organization `6b30401de25ec2b7dc9ac8f7`. Instagram channel `6b30405201be4a856c10af0b`. YouTube channel `6b30407001be4a856c10b054`.
-1. Copy the finished file to `/mnt/user-data/outputs/`, run `sync` then `sha256sum` on it, and send it with Buffer `upload_client_file`. uploads.buffer.com is blocked from the shell.
+1. Copy the finished file to `/mnt/user-data/outputs/`, run `sync`, and get its exact size with `stat -c %s`. Call Buffer `upload_asset` with file name and size, then send it from the shell: `curl --fail-with-body -X PUT --data-binary "@FILE" "LINK"` with the link it returned, good for 30 minutes. The answer must say status ready. Neal allowed uploads.buffer.com on Dec 28. If it is blocked again, tell him to check Settings > Capabilities and use no other route. Never save the link in the repo. `upload_client_file` fails with code -32021, do not use it.
 2. Instagram: `create_post`, mode customScheduled, schedulingType automatic, type reel, shouldShareToFeed true, isAiGenerated true. The voice is AI, and Instagram wants realistic AI audio labeled.
 3. Times in America/Phoenix, offset -07:00: see Daily schedule.
 4. YouTube: ONLY ONE Short per 24 hours on the free plan. Send the strongest video of the day at 19:30, type short, categoryId 24, madeForKids false, privacy public. More than one fails.
    Extra YouTube posts go through Metricool `createScheduledPost`, blogId 9211071, provider youtube, media = the `source` link that Buffer returned for the uploaded video.
-   Every upload shows Neal an Allow popup, one tap per video. Finish all videos first, send them to him and save the source, then upload one at a time in slot order and schedule each one right after its upload. If an upload comes back as timed out or not run, call it again. If he pressed deny, do not send that video again.
+   Finish all videos first, send them to him and save the source, then upload one at a time in slot order and schedule each one right after its upload. If an approval popup does appear and he denies it, do not send that video again. If he deleted a post, do not put it back.
 5. Free plan holds 10 waiting posts per channel. Before posting, list the posts for today so nothing is posted twice.
 6. Never buy credits, upgrade a plan, delete a post that is not from today's run, or post anywhere else.
 
