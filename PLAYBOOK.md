@@ -60,7 +60,7 @@ Do this in every video:
 
 ## Look and voice, set by Neal on Dec 28. Overrides older style advice
 He said the reels feel cheap, the voice does not sound right, and everything is too cartoony. Applies to every new video:
-1. Voice: use `kit/st.py`, Supertonic, `say(text, sid, speed, steps)`. Voices 0 to 4 are women, 5 to 9 are men. Narrator 5, woman 1, Doug 6, until Neal picks others from the voice test. No pitch shifting, no `fx`, no Kokoro acting pass. Speed 1.0 to 1.2. Pattern: `d1229-doug/voice.py`, which also writes timing.json.
+1. Voice: use `kit/st.py`, Supertonic, `say(text, sid, speed, steps)`. Voices 0 to 4 are women, 5 to 9 are men. Neal picked these on Dec 28: sid 7 for casual everyday lines, narrators, quizzes and Max. Sid 6 for serious or dramatic lines and Doug's deadpan. Sid 1 for Zoe, he has not judged that one. No pitch shifting, no `fx`, no Kokoro acting pass. Speed 1.0 to 1.2. Pattern: `d1229-doug/voice.py`, which also writes timing.json.
 2. Look: `d1229-doug` is the reference. Dark real rooms, one warm light, one cool light, soft blurred background, film grain, real materials. Human characters with small calm eyes. No googly eyes, no faces on food, no sunburst backgrounds, no confetti.
 3. Captions: plain white, 68px, up to 4 words, no thick outline, no bouncing.
 4. Sound: room tone, foley, low tension bed. No cartoon pops, boings or bells.
