@@ -22,6 +22,18 @@ One run at about 4 AM Phoenix does the whole day: trend research, all videos, th
 - Instagram slots: 9:30, 12:30, 15:30, 19:00. Four videos, one per slot. A slot counts as taken if a post is already within 60 minutes of it. Make only as many videos as there are free slots.
 - YouTube: the best video through Buffer at 19:30, and at least 24 hours after the last Buffer YouTube post. The 9:30 video also goes to YouTube at 9:30 through Metricool, while fewer than 18 posts were published there this calendar month.
 - Mix while CONVERT is paused: 3 REACH and 1 BRIDGE.
+### TEST PHASE, set by Neal on Dec 28. Runs until he says Taste Match is live, about Jan 11. Overrides the REACH and BRIDGE mix
+Goal: find out which kinds of video pull views, so launch week uses only proven ones. No BRIDGE videos, no Taste Match, no download lines.
+Four formats, one of each per day, and move each to a different slot every day so time of day does not decide the winner:
+- A. Doug skit, 4 to 6 seconds, pattern `d1229-doug5`.
+- B. Two food pick quiz, 8 to 12 seconds, hook like `d1227-berry`, but realistic food and the new lighting.
+- C. Impossible food puzzle, one giant object and one task, like the donut, in the new look.
+- D. Wild card taken from today's trend research.
+Rules: change one main thing at a time inside a format. Write the format letter, slot and what is being tested in `history.json`.
+Scoring: judge a video only after 24 hours. Record views, skip rate, average watch time divided by length, shares and comments. Use the median of a format, never one lucky hit. If Neal sends a retention graph, record seconds 1, 2, 3, 4 and the end.
+After 4 videos of a format: if its median views are the lowest of the four, drop it and give the slot to a new format idea. Give the best format two slots.
+Each run's final message starts with a scoreboard: format, videos so far, median views, median watched percent. Say "too early" below 3 videos.
+On Jan 10 write `RESULTS.md`: the top 2 formats, the top 3 hooks, best slot, best length, and 5 ready launch ideas for Taste Match in the winning formats.
 ### Trend research, first job of every run
 Find food videos blowing up right now: posted in the last 7 days, or a format clearly rising this week. Look in animated food, food puzzles and quizzes, food debates, what if food and animal skits, and food trends people are talking about. Use web search, public YouTube Shorts pages and trend reports. Write down real view counts and dates only when a page shows them, never a guess. Save the 5 best to `trends.json` with date, link, views if shown, why people stop, and the Gobbl version.
 At least 2 of the day's videos must come from that list. Take the topic, question or format, never the footage, script, characters, audio or jokes. If a trend does not fit food, skip it.
