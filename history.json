@@ -122,8 +122,11 @@
    "https://mathworld.wolfram.com/TorusCutting.html",
    "own computation for the flat case"
   ],
-  "ig_views": 20000,
-  "note": "Neal, Dec 26: 3500 at 18:04, 13000 at 21:26, 20000 at 22:42. Public page at 22:42: 65 likes, 1 comment. Best reel so far."
+  "ig_views": 20991,
+  "note": "Neal, Dec 26: 3500 at 18:04, 13000 at 21:26, 20000 at 22:42. Public page at 22:42: 65 likes, 1 comment. Best reel so far.",
+  "shares": 2,
+  "avg_watch_s": 13.1,
+  "stats_from": "Buffer numbers, last refreshed Dec 27 at 15:37 Phoenix"
  },
  {
   "date": "2026-12-26",
@@ -134,7 +137,11 @@
   "posted": "instagram 18:30",
   "sources": [
    "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/"
-  ]
+  ],
+  "ig_views": 1492,
+  "shares": 1,
+  "avg_watch_s": 8.5,
+  "stats_from": "Buffer numbers, last refreshed Dec 27 at 15:37 Phoenix"
  },
  {
   "date": "2026-12-26",
@@ -143,7 +150,11 @@
   "hook": "Do you want FRIES?!",
   "folder": "d1226-nothungry",
   "posted": "instagram 20:45",
-  "sources": []
+  "sources": [],
+  "ig_views": 1382,
+  "shares": 0,
+  "avg_watch_s": 7.4,
+  "stats_from": "Buffer numbers, last refreshed Dec 27 at 15:37 Phoenix"
  },
  {
   "date": "2026-12-26",
@@ -154,7 +165,11 @@
   "posted": "instagram 18:40",
   "sources": [
    "trend list from Neal: Hollow Purple pets"
-  ]
+  ],
+  "ig_views": 793,
+  "shares": 1,
+  "avg_watch_s": 7.4,
+  "stats_from": "Buffer numbers, last refreshed Dec 27 at 15:37 Phoenix"
  },
  {
   "date": "2026-12-26",
@@ -164,7 +179,11 @@
   "folder": "d1226-pause",
   "posted": "instagram 19:40",
   "sources": [],
-  "note": "Neal asked to test a 3 second reel. The quality gate fails it on length by design."
+  "note": "Neal asked to test a 3 second reel. The quality gate fails it on length by design.",
+  "ig_views": 226,
+  "shares": 0,
+  "avg_watch_s": 3.1,
+  "stats_from": "Buffer numbers, last refreshed Dec 27 at 15:37 Phoenix"
  },
  {
   "date": "2026-12-26",
@@ -177,8 +196,11 @@
    "https://proofwiki.org/wiki/Henry_Ernest_Dudeney/Modern_Puzzles/106_-_Dissecting_the_Moon/Solution",
    "own computation"
   ],
-  "ig_views": 2100,
-  "note": "Neal, Dec 26 at 22:42, about 70 minutes in. Public page: 12 likes, 0 comments visible."
+  "ig_views": 2409,
+  "note": "Neal, Dec 26 at 22:42, about 70 minutes in. Public page: 12 likes, 0 comments visible.",
+  "shares": 0,
+  "avg_watch_s": 9.6,
+  "stats_from": "Buffer numbers, last refreshed Dec 27 at 15:37 Phoenix"
  },
  {
   "date": "2026-12-27",
@@ -228,7 +250,12 @@
    "https://mathworld.wolfram.com/CircleDivisionbyLines.html",
    "own computation"
   ],
-  "note": "Copies the donut shape: wrong answer, right answer, then a bigger answer. Compare it with the croissant and chocolate, which end on a question."
+  "note": "Copies the donut shape: wrong answer, right answer, then a bigger answer. Compare it with the croissant and chocolate, which end on a question.",
+  "ig_views": 6571,
+  "shares": 0,
+  "avg_watch_s": 12.1,
+  "yt_views": 646,
+  "stats_from": "Buffer numbers, last refreshed Dec 27 at 15:37 Phoenix"
  },
  {
   "date": "2026-12-27",
@@ -240,7 +267,12 @@
   "sources": [
    "classic poisoned ice riddle, no facts claimed"
   ],
-  "note": "New format test. Gobbl appears only as a 2.5 second joke post before the twist. Neal rejected a first idea about the brain deleting your dinner as too product focused from the start."
+  "note": "New format test. Gobbl appears only as a 2.5 second joke post before the twist. Neal rejected a first idea about the brain deleting your dinner as too product focused from the start.",
+  "ig_views": 1655,
+  "shares": 0,
+  "avg_watch_s": 12.2,
+  "yt_views": 1212,
+  "stats_from": "Buffer numbers, last refreshed Dec 27 at 15:37 Phoenix"
  },
  {
   "date": "2026-12-27",
@@ -252,7 +284,12 @@
   "sources": [
    "original story, no facts claimed"
   ],
-  "note": "New format test, asked for by Neal: cinematic and dramatic for no reason. Gobbl is the rating card, Rated 9.8 on Gobbl. Narrator voice am_onyx, original score in sfx.py."
+  "note": "New format test, asked for by Neal: cinematic and dramatic for no reason. Gobbl is the rating card, Rated 9.8 on Gobbl. Narrator voice am_onyx, original score in sfx.py.",
+  "ig_views": 184,
+  "shares": 0,
+  "avg_watch_s": 4.7,
+  "yt_views": 3,
+  "stats_from": "Buffer numbers, last refreshed Dec 27 at 15:37 Phoenix, only 2.3 hours after posting"
  },
  {
   "date": "2026-12-27",
@@ -320,6 +357,21 @@
    "https://www.mcgill.ca/oss/node/6843"
   ],
   "note": "End answer: watermelon. A cherry is a stone fruit. Two huge foods, first twist at 1.1 seconds. Compare the graph with d1227-melon and d1227-meatball."
+ },
+ {
+  "date": "2026-12-28",
+  "format": "REACH pick plus skit, trend",
+  "idea": "Mouse picks the quiet snack next to a sleeping dragon. Narrator yells and wakes it. Fire toasts the marshmallows",
+  "hook": "Shh! Pick the quiet snack!",
+  "folder": "d1228-dragon",
+  "trend": "Silent food challenge",
+  "posted": "MADE, NOT SCHEDULED YET. Planned Instagram Dec 28 15:30 (Buffer)",
+  "sources": [
+   "https://virlo.ai/trends/silent-food-challenge",
+   "https://stupiddope.com/2026/12/silent-food-challenge-explained/",
+   "no facts claimed in the video"
+  ],
+  "note": "No puzzle left open. Compare the first 3 seconds with d1227-melon and d1227-berry."
  },
  {
   "date": null,

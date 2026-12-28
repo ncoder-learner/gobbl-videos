@@ -1,0 +1,18 @@
+import json
+L=[]
+def a(s,cap=None,gap=.07,speed=1.2,**fx):L.append(dict(say=s,cap=cap or s,gap=gap,speed=speed,fx={**dict(range=1.4,shift=1.0,contour=[[0,1.05],[1,1.05]],gain=.85),**fx}))
+a("Shh! Pick the quiet snack!","SHH! Pick the QUIET snack!",gap=.03,speed=1.3)
+a("Or the dragon wakes up.","Or the DRAGON wakes up.",range=1.5)
+a("A chip? Or a marshmallow?","A CHIP? Or a MARSHMALLOW?",gap=.3,speed=1.1,contour=[[0,1],[1,1.2]])
+a("Marshmallow. Totally silent.","MARSHMALLOW. Totally SILENT.",gap=.12)
+a("A carrot? Or a banana?","A CARROT? Or a BANANA?",gap=.12,speed=1.12,contour=[[0,1],[1,1.2]])
+a("Not the carrot! Not the carrot!","NOT the carrot! NOT the carrot!",gap=.3,speed=1.32,range=1.8,shift=1.2,gain=.95)
+a("Banana. Good boy.","BANANA. Good boy.",gap=.1,shift=.95)
+a("Last one. Open this bag.","LAST ONE. Open this BAG.",gap=.1)
+a("Slowly. Slowly.","SLOWLY. SLOWLY.",gap=.35,speed=.98,range=1.1,shift=.95)
+a("Yes! He did it!","YES! HE DID IT!",gap=.4,speed=1.02,range=1.9,shift=1.3,gain=1.35,drive=1.0,emph={"3":[1.4,1.1,1.2]})
+a("Oh. That was me.","Oh. That was ME.",gap=.05,speed=1.05,range=1.1,shift=.92,contour=[[0,1],[1,.88]])
+L.append(dict(hold=1.0))
+L.append(dict(say="Mmm! Toasted marshmallows!",cap="Mmm! TOASTED marshmallows!",voice="am_onyx",gap=.15,speed=1.1,fx=dict(range=1.6,shift=.8,gain=1.15,drive=.4,contour=[[0,1],[1,1.1]])))
+a("Send this to your loudest friend!","SEND THIS to your LOUDEST friend!",gap=0,shift=1.1,gain=1)
+json.dump(dict(voice="am_fenrir",speed=1.2,lead=0.0,tail=.2,lines=L,music=dict(kind="pizz",bpm=112,gain=.3,chords=[[57,60,64],[56,59,64],[57,60,64],[53,57,60]],mute=[[8,11]]),sfx=[["pop",0,0,.01]]),open('d1228-dragon/spec.json','w'))
