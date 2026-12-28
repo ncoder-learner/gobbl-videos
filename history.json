@@ -283,7 +283,7 @@
   "idea": "Dog and cat split the couch over oysters",
   "hook": "One question DESTROYED this friendship!",
   "folder": "d1228-couch",
-  "posted": "SCHEDULED Dec 28: Instagram 19:00 (Buffer), YouTube 19:30 (Buffer). Slot taken. Instagram 9:30 and 15:30 are free on Dec 28. Both YouTube slots are taken that day.",
+  "posted": "SCHEDULED Dec 28: Instagram 19:00 (Buffer), YouTube 19:30 (Buffer). Slot taken. Only Instagram 15:30 is free on Dec 28. Both YouTube slots are taken that day.",
   "note": "Compare sends against d1228-ends."
  },
  {
@@ -307,6 +307,19 @@
    "own computation, 2 cubed is 8"
   ],
   "note": "End question answer: 27, because 3 times as wide is 3x3x3. Assumes same round shape."
+ },
+ {
+  "date": "2026-12-28",
+  "format": "REACH quiz, pick",
+  "idea": "Which one is a true berry: strawberry or banana, raspberry or pumpkin, blackberry or eggplant, cherry or watermelon",
+  "hook": "Which one is a berry?",
+  "folder": "d1227-berry",
+  "posted": "SCHEDULED Instagram Dec 28 9:30 (Buffer). Slot taken.",
+  "sources": [
+   "https://www.livescience.com/57477-why-are-bananas-considered-berries.html",
+   "https://www.mcgill.ca/oss/node/6843"
+  ],
+  "note": "End answer: watermelon. A cherry is a stone fruit. Two huge foods, first twist at 1.1 seconds. Compare the graph with d1227-melon and d1227-meatball."
  },
  {
   "date": null,
