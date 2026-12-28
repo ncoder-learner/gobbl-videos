@@ -365,13 +365,13 @@
   "hook": "Shh! Pick the quiet snack!",
   "folder": "d1228-dragon",
   "trend": "Silent food challenge",
-  "posted": "MADE, NOT SCHEDULED. Buffer upload_client_file failed at 04:30 and again at 09:13 on Dec 28 with 'This app can't send files to this connector', code -32021. No popup. Neal was told to post it by hand at 15:30. Check Instagram before reusing",
+  "posted": "SCHEDULED Instagram Dec 28 15:30 (Buffer). Slot taken.",
   "sources": [
    "https://virlo.ai/trends/silent-food-challenge",
    "https://stupiddope.com/2026/12/silent-food-challenge-explained/",
    "no facts claimed in the video"
   ],
-  "note": "No puzzle left open. Compare the first 3 seconds with d1227-melon and d1227-berry.",
+  "note": "No puzzle left open. Compare the first 3 seconds with d1227-melon and d1227-berry. Uploaded at 11:02 with Buffer upload_asset and a direct PUT, after Neal allowed uploads.buffer.com and said to try it. upload_client_file had failed 4 times with code -32021.",
   "caption": "Shh. One loud bite and it's over 🐉🤫\n\nSend this to the friend who opens snacks in the movie theater.\n\n#silentfoodchallenge #foodhumor #dragon #funnyanimation #gobbl"
  },
  {
