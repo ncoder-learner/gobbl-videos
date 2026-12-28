@@ -53,7 +53,8 @@ Do this in every video:
 3. Something important changes on screen by 1.0, 2.0 and 3.0 seconds. No black frames, no letterbox, no scene that starts empty.
 4. Leaving early must cost the answer. The payoff is at the end, plus a second surprise that makes people rewatch.
 5. Test: mute it and look at frames 0, 0.5, 1.0, 1.5, 2.0 and 3.0 side by side. If a stranger cannot say what to do by 0.5, or two frames in a row look the same, redo the opening.
-Example: `d1227-meatball`.
+6. Real test of these rules, meatball reel, Neal's Instagram graph after 45 minutes: about 76% left at 1 second, 57% at 2, 48% at 3, 31% at 4, then nearly flat and 19% at the end. The hook FAILED. A job in second 0 is not enough. Likely reasons, not proven: every object was small, 9 things on screen, and the bowls moved too fast to follow so people gave up at 3 to 4 seconds. The late half held, so the payoff was fine.
+7. So: one or two huge objects that fill the frame, readable at phone size, at most one idea on screen. The task must feel easy at first. Never make the viewer fail before second 5. Next test of this: `d1227-melon`, a pick between two foods.
 
 ## Script rules from Neal
 - Frame 1 and the first line must be something crazy that stops a scroll. The first word starts at 0.0 seconds.

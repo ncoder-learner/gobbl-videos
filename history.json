@@ -294,7 +294,19 @@
   "folder": "d1227-meatball",
   "posted": "Instagram Dec 27 19:50 (Buffer), YouTube Dec 27 20:05 (Metricool)",
   "sources": [],
-  "note": "Answer: donut, chocolate, ramen in that order. Meatball is under 3. Test of the new hook rules."
+  "note": "Answer: donut, chocolate, ramen in that order. Meatball is under 3. Test of the new hook rules. RESULT after 45 min: 57% left at 2 s, 31% at 4 s. Hook failed."
+ },
+ {
+  "date": "2026-12-27",
+  "format": "REACH quiz, pick",
+  "idea": "1 big watermelon or 7 small, big is twice as wide",
+  "hook": "One big watermelon, or seven small ones?",
+  "folder": "d1227-melon",
+  "posted": "Dec 27 evening, Instagram (Buffer) and YouTube (Metricool)",
+  "sources": [
+   "own computation, 2 cubed is 8"
+  ],
+  "note": "End question answer: 27, because 3 times as wide is 3x3x3. Assumes same round shape."
  },
  {
   "date": null,
