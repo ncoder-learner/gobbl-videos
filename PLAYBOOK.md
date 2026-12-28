@@ -1,6 +1,6 @@
 # Gobbl daily videos: rulebook
 
-Goal: more views per video on Instagram `gobblofficial` and the Gobbl YouTube channel. Quality beats quantity. Two good videos beat three with a bad one.
+Goal: more views per video on Instagram `gobblofficial` and the Gobbl YouTube channel. Quality beats quantity. Three good videos beat four with a bad one.
 
 ## Setup
 `bash setup.sh` installs everything. Then work in a new folder at the repo root for each video, named `dMMDD-name`. Folders must sit at the root because pages load `../kit/assets`.
@@ -17,17 +17,26 @@ Goal: more views per video on Instagram `gobblofficial` and the Gobbl YouTube ch
 | Bait and switch elevator | 520 | flopped |
 | True story hippo | 220 | flopped, 47% skip |
 | App story, app demo, dev humor | 150 to 250 | bad for views. Only make as the daily CONVERT video, with a story hook |
+## Daily schedule, set by Neal on Dec 27 at night. Overrides any older time or count in this file
+One run at about 4 AM Phoenix does the whole day: trend research, all videos, then uploads. Neal wakes up, taps Allow on each upload popup, and the whole day gets scheduled.
+- Instagram slots: 9:30, 12:30, 15:30, 19:00. Four videos, one per slot. A slot counts as taken if a post is already within 60 minutes of it. Make only as many videos as there are free slots.
+- YouTube: the best video through Buffer at 19:30, and at least 24 hours after the last Buffer YouTube post. The 9:30 video also goes to YouTube at 9:30 through Metricool, while fewer than 18 posts were published there this calendar month.
+- Mix while CONVERT is paused: 3 REACH and 1 BRIDGE.
+### Trend research, first job of every run
+Find food videos blowing up right now: posted in the last 7 days, or a format clearly rising this week. Look in animated food, food puzzles and quizzes, food debates, what if food and animal skits, and food trends people are talking about. Use web search, public YouTube Shorts pages and trend reports. Write down real view counts and dates only when a page shows them, never a guess. Save the 5 best to `trends.json` with date, link, views if shown, why people stop, and the Gobbl version.
+At least 2 of the day's videos must come from that list. Take the topic, question or format, never the footage, script, characters, audio or jokes. If a trend does not fit food, skip it.
+
 ## Daily mix, set by Neal on Dec 27: reach, bridge, convert. This replaces the old daily mix
 Goal is app users, not views. One of each per day.
-1. REACH, 12:00. Views only. New food puzzle in the donut style, or a trailer or mystery. Gobbl 2 seconds at most. Judge by views. Never the same puzzle twice, answer proven by own computation and a source.
-2. BRIDGE, 15:30. A food argument or taste test the viewer joins, and Gobbl is how it gets settled: a duel, a rating, two people scoring the same food. Real app screens from `v14/ui` for about a third of the video. Judge by comments, shares and profile visits.
-3. CONVERT, 19:00. Opens with a curious or honest story, never a feature list, then the app is on screen for most of the video and it ends with one clear action. Low views are expected. Judge by installs and link clicks. Only true claims, only real screens, never invented users, reviews, numbers or results. Say Android only until iPhone is live.
-PAUSED from Dec 27 until Neal says the new Gobbl version is live: no CONVERT videos and no "download Gobbl" lines anywhere. The Google Play version is old and iPhone is in review. Until then make 2 REACH and 1 BRIDGE a day. BRIDGE videos end with "send this to a friend and see if you match". Captions may say follow, nothing more. Do not mention Taste Match, a link, new features or dates until Neal sends the link. Do not show app screens in new videos, because the design is changing.
+1. REACH. Views only. New food puzzle in the donut style, or a trailer or mystery. Gobbl 2 seconds at most. Judge by views. Never the same puzzle twice, answer proven by own computation and a source.
+2. BRIDGE. A food argument or taste test the viewer joins, and Gobbl is how it gets settled: a duel, a rating, two people scoring the same food. Real app screens from `v14/ui` for about a third of the video. Judge by comments, shares and profile visits.
+3. CONVERT. Opens with a curious or honest story, never a feature list, then the app is on screen for most of the video and it ends with one clear action. Low views are expected. Judge by installs and link clicks. Only true claims, only real screens, never invented users, reviews, numbers or results. Say Android only until iPhone is live.
+PAUSED from Dec 27 until Neal says the new Gobbl version is live: no CONVERT videos and no "download Gobbl" lines anywhere. The Google Play version is old and iPhone is in review. Until then make 3 REACH and 1 BRIDGE a day. BRIDGE videos end with "send this to a friend and see if you match". Captions may say follow, nothing more. Do not mention Taste Match, a link, new features or dates until Neal sends the link. Do not show app screens in new videos, because the design is changing.
 TASTE MATCH, the web game, details from Dec 27. NOT LIVE. Never post, show or mention the name or links until Neal himself says go.
 - Links, use exactly as written because the ending is how visits are counted. Instagram: https://gobbl-501919.web.app/match/?from=instagram  YouTube: https://gobbl-501919.web.app/match/?from=youtube
 - Players rate each food Nope, Meh, Good or Love, then see a match percent and their biggest disagreement.
 - Foods for now: pizza, sushi, burger, mushrooms, tacos, oysters, fried chicken, dark chocolate, ramen, ice cream. They can still change, so do not show all 10 in one video before Neal confirms.
-- BRIDGE videos use only foods from this list and the same four ratings, never a 0 to 10 score. Next two: "One of these foods ends friendships", and dog and cat split up over OYSTERS.
+- BRIDGE videos use only foods from this list and the same four ratings, never a 0 to 10 score.
 Evidence: Food Simp got 92.6M views from animated talking food and an estimated 8,000 monthly downloads. Sortd got 10K downloads from 2.84M views with founder demos.
 Check `history.json` and never repeat an idea, animal, food pair or hook.
 
@@ -74,8 +83,10 @@ Instagram: one curious line that does not spoil it, a blank line, a "send this t
 Organization `6b30401de25ec2b7dc9ac8f7`. Instagram channel `6b30405201be4a856c10af0b`. YouTube channel `6b30407001be4a856c10b054`.
 1. Copy the finished file to `/mnt/user-data/outputs/`, run `sync` then `sha256sum` on it, and send it with Buffer `upload_client_file`. uploads.buffer.com is blocked from the shell.
 2. Instagram: `create_post`, mode customScheduled, schedulingType automatic, type reel, shouldShareToFeed true, isAiGenerated true. The voice is AI, and Instagram wants realistic AI audio labeled.
-3. Times in America/Phoenix, offset -07:00: 12:00, 15:30, 19:00.
-4. YouTube: ONLY ONE Short per 24 hours on the free plan. Send the strongest video of the day at 19:00, type short, categoryId 24, madeForKids false, privacy public. More than one fails.
+3. Times in America/Phoenix, offset -07:00: see Daily schedule.
+4. YouTube: ONLY ONE Short per 24 hours on the free plan. Send the strongest video of the day at 19:30, type short, categoryId 24, madeForKids false, privacy public. More than one fails.
+   Extra YouTube posts go through Metricool `createScheduledPost`, blogId 9211071, provider youtube, media = the `source` link that Buffer returned for the uploaded video.
+   Every upload shows Neal an Allow popup, one tap per video. Finish all videos first, send them to him and save the source, then upload one at a time in slot order and schedule each one right after its upload. If an upload comes back as timed out or not run, call it again. If he pressed deny, do not send that video again.
 5. Free plan holds 10 waiting posts per channel. Before posting, list the posts for today so nothing is posted twice.
 6. Never buy credits, upgrade a plan, delete a post that is not from today's run, or post anywhere else.
 
