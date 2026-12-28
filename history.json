@@ -365,13 +365,14 @@
   "hook": "Shh! Pick the quiet snack!",
   "folder": "d1228-dragon",
   "trend": "Silent food challenge",
-  "posted": "MADE, NOT SCHEDULED YET. Planned Instagram Dec 28 15:30 (Buffer)",
+  "posted": "MADE, NOT SCHEDULED. Buffer upload_client_file failed twice on Dec 28 at 04:30 with 'This app can't send files to this connector', code -32021. No popup appeared. Planned Instagram Dec 28 15:30",
   "sources": [
    "https://virlo.ai/trends/silent-food-challenge",
    "https://stupiddope.com/2026/12/silent-food-challenge-explained/",
    "no facts claimed in the video"
   ],
-  "note": "No puzzle left open. Compare the first 3 seconds with d1227-melon and d1227-berry."
+  "note": "No puzzle left open. Compare the first 3 seconds with d1227-melon and d1227-berry.",
+  "caption": "Shh. One loud bite and it's over 🐉🤫\n\nSend this to the friend who opens snacks in the movie theater.\n\n#silentfoodchallenge #foodhumor #dragon #funnyanimation #gobbl"
  },
  {
   "date": null,
