@@ -365,7 +365,7 @@
   "hook": "Shh! Pick the quiet snack!",
   "folder": "d1228-dragon",
   "trend": "Silent food challenge",
-  "posted": "MADE, NOT SCHEDULED. Buffer upload_client_file failed twice on Dec 28 at 04:30 with 'This app can't send files to this connector', code -32021. No popup appeared. Planned Instagram Dec 28 15:30",
+  "posted": "MADE, NOT SCHEDULED. Buffer upload_client_file failed at 04:30 and again at 09:13 on Dec 28 with 'This app can't send files to this connector', code -32021. No popup. Neal was told to post it by hand at 15:30. Check Instagram before reusing",
   "sources": [
    "https://virlo.ai/trends/silent-food-challenge",
    "https://stupiddope.com/2026/12/silent-food-challenge-explained/",
