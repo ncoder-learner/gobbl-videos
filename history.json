@@ -351,12 +351,12 @@
   "idea": "Which one is a true berry: strawberry or banana, raspberry or pumpkin, blackberry or eggplant, cherry or watermelon",
   "hook": "Which one is a berry?",
   "folder": "d1227-berry",
-  "posted": "SCHEDULED Instagram Dec 28 9:30 (Buffer). Slot taken.",
+  "posted": "Instagram Dec 28 9:30 (Buffer)",
   "sources": [
    "https://www.livescience.com/57477-why-are-bananas-considered-berries.html",
    "https://www.mcgill.ca/oss/node/6843"
   ],
-  "note": "End answer: watermelon. A cherry is a stone fruit. Two huge foods, first twist at 1.1 seconds. Compare the graph with d1227-melon and d1227-meatball."
+  "note": "End answer: watermelon. A cherry is a stone fruit. Two huge foods, first twist at 1.1 seconds. Compare the graph with d1227-melon and d1227-meatball. RESULT after 3 h: 91% left at 1 s, 77% at 2, 63% at 3, 55% at 4, 34% at the end. Best measured hook so far."
  },
  {
   "date": "2026-12-28",

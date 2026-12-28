@@ -55,6 +55,8 @@ Do this in every video:
 5. Test: mute it and look at frames 0, 0.5, 1.0, 1.5, 2.0 and 3.0 side by side. If a stranger cannot say what to do by 0.5, or two frames in a row look the same, redo the opening.
 6. Real test of these rules, meatball reel, Neal's Instagram graph after 45 minutes: about 76% left at 1 second, 57% at 2, 48% at 3, 31% at 4, then nearly flat and 19% at the end. The hook FAILED. A job in second 0 is not enough. Likely reasons, not proven: every object was small, 9 things on screen, and the bowls moved too fast to follow so people gave up at 3 to 4 seconds. The late half held, so the payoff was fine.
 7. So: one or two huge objects that fill the frame, readable at phone size, at most one idea on screen. The task must feel easy at first. Never make the viewer fail before second 5. Next test of this: `d1227-melon`, a pick between two foods.
+8. Berry reel `d1227-berry`, Neal's Instagram graph 3 hours after posting: about 91% left at 1 second, 77% at 2, 63% at 3, 55% at 4, 50% at 5, 45% at 7, 34% at the end. Meatball had 77, 57, 48, 31 and ended on 20. Two huge foods with one easy pick is the best hook measured so far. Use it as the default REACH opening, with a new question and new foods each time.
+9. Its weak spot is seconds 1 to 3, where 28 points left. That is right after the first answer: "Wrong! It's the banana! Strawberries lied to you!" runs from 1.1 to 3.0 with no open question. Likely cause, not proven. So: ask the next question within 1 second of every answer, no joke line after the first answer, and have the second pair on screen by 2.0 seconds. Save jokes for after second 6.
 
 ## Script rules from Neal
 - Frame 1 and the first line must be something crazy that stops a scroll. The first word starts at 0.0 seconds.
