@@ -271,10 +271,10 @@
   "sources": [],
   "format": "BRIDGE rate-along",
   "idea": "Food safety lab: rate mushrooms, dark chocolate, ramen, oysters",
-  "hook": "One of these foods is about to END a friendship!",
+  "hook": "Mushrooms! Nope, meh, good, or love?",
   "folder": "d1228-ends",
   "posted": "SCHEDULED Dec 28: Instagram 12:00 (Buffer), YouTube 12:00 (Metricool). Slot taken.",
-  "note": "No app name, no link. Watch sends and comments with ratings."
+  "note": "Opening redone Dec 27 so the viewer rates in second 0. No app name, no link."
  },
  {
   "date": "2026-12-28",
@@ -285,6 +285,16 @@
   "folder": "d1228-couch",
   "posted": "SCHEDULED Dec 28: Instagram 19:00 (Buffer), YouTube 19:30 (Buffer). Slot taken. Instagram 9:30 and 15:30 are free on Dec 28. Both YouTube slots are taken that day.",
   "note": "Compare sends against d1228-ends."
+ },
+ {
+  "date": "2026-12-27",
+  "format": "REACH shell game",
+  "idea": "Track the meatball under 3 bowls while a cat steals 3 foods behind it",
+  "hook": "Don't lose the meatball!",
+  "folder": "d1227-meatball",
+  "posted": "Instagram Dec 27 19:50 (Buffer), YouTube Dec 27 20:05 (Metricool)",
+  "sources": [],
+  "note": "Answer: donut, chocolate, ramen in that order. Meatball is under 3. Test of the new hook rules."
  },
  {
   "date": null,

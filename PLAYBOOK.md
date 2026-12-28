@@ -40,6 +40,21 @@ TASTE MATCH, the web game, details from Dec 27. NOT LIVE. Never post, show or me
 Evidence: Food Simp got 92.6M views from animated talking food and an estimated 8,000 monthly downloads. Sortd got 10K downloads from 2.84M views with founder demos.
 Check `history.json` and never repeat an idea, animal, food pair or hook.
 
+## Hook rules, from the first 3 seconds of 12 videos, Dec 27. Neal saw the retention graph drop in seconds 1 to 3 on chocolate, hamster, pizza, poison and The Last Slice. These override other hook advice
+What held: videos where the viewer is already doing something in second 0. Lowest skip rates of all, 26.5% and 26.7%, both opened on a pick between two foods. Donut opened on a full task in 1.6 seconds and was watched 93% of its length.
+What lost people:
+- Hype before the task. "This chocolate bar breaks everyone's brain" spends 2 seconds saying nothing.
+- Setup before the action. Poison needs 2.9 seconds of talking over a frozen picture.
+- The same opening again. "What if an animal ate ONLY" and "Cut this with only N cuts" were seen too many times. Do not use either opening before Jan 10.
+- A still first shot. All five held one picture for 1.3 seconds or longer. The trailer even went black at 1.5 seconds and kept 27% of its length on average.
+Do this in every video:
+1. The first sentence is a job for the viewer: follow it, pick one, find it, stop it. Under 1.2 seconds, 6 words or less. No "wait for it", no "breaks your brain", no "you won't believe".
+2. Something is already moving in frame 0, and the job has started by 0.6 seconds.
+3. Something important changes on screen by 1.0, 2.0 and 3.0 seconds. No black frames, no letterbox, no scene that starts empty.
+4. Leaving early must cost the answer. The payoff is at the end, plus a second surprise that makes people rewatch.
+5. Test: mute it and look at frames 0, 0.5, 1.0, 1.5, 2.0 and 3.0 side by side. If a stranger cannot say what to do by 0.5, or two frames in a row look the same, redo the opening.
+Example: `d1227-meatball`.
+
 ## Script rules from Neal
 - Frame 1 and the first line must be something crazy that stops a scroll. The first word starts at 0.0 seconds.
 - Every sentence answers the one before it and opens a new question.
