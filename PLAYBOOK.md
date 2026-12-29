@@ -72,7 +72,13 @@ Do this in every video:
 
 ## Look and voice, set by Neal on Dec 28. Overrides older style advice
 He said the reels feel cheap, the voice does not sound right, and everything is too cartoony. Applies to every new video:
-1. Voice: use `kit/st.py`, Supertonic, `say(text, sid, speed, steps)`. Voices 0 to 4 are women, 5 to 9 are men. Neal picked these on Dec 28: sid 7 for casual everyday lines, narrators, quizzes and Max. Sid 6 for serious or dramatic lines and Doug's deadpan. Sid 1 for Zoe, he has not judged that one. No pitch shifting, no `fx`, no Kokoro acting pass. Speed 1.0 to 1.2. Pattern: `d1229-doug/voice.py`, which also writes timing.json.
+0. MAIN VOICE since Dec 28, 5:39 PM: Neal's own cloned voice, his skill `neal-voice`. Load that skill first, then use `kit/neal.py`, which writes voice.wav and timing.json. It replaces sid 7 as the narrator in every new video: quizzes, puzzles, wild cards, and a storyteller line in skits.
+   - Write 6 to 18 words a line, the way a teenager talks, with contractions. Pace 1.05 to 1.12. The first line still has to be a job for the viewer.
+   - It cannot shout, whisper or laugh, and one or two word lines come out rough. So shouts, one word gags and other characters stay with the voices in point 1. Doug is always sid 6.
+   - Never ship a line flagged CHECK THIS LINE or a match under 0.6. Do not pitch shift it or process it again before the mix.
+   - THIS REPO IS PUBLIC. Never commit his recordings, prompts, the skill folder or any voice audio. Never make the voice say something about real people, or claims Neal has not made. Videos only.
+   - If the skill or its model download is missing in a run, finish the video with sid 7 and say so in the final message.
+1. Other voices: use `kit/st.py`, Supertonic, `say(text, sid, speed, steps)`. Voices 0 to 4 are women, 5 to 9 are men. Neal picked these on Dec 28: sid 7 for casual everyday lines, narrators, quizzes and Max. Sid 6 for serious or dramatic lines and Doug's deadpan. Sid 1 for Zoe, he has not judged that one. No pitch shifting, no `fx`, no Kokoro acting pass. Speed 1.0 to 1.2. Pattern: `d1229-doug/voice.py`, which also writes timing.json.
 2. Look: `d1229-doug` is the reference. Dark real rooms, one warm light, one cool light, soft blurred background, film grain, real materials. Human characters with small calm eyes. No googly eyes, no faces on food, no sunburst backgrounds, no confetti.
 3. Captions: plain white, 68px, up to 4 words, no thick outline, no bouncing.
 4. Sound: room tone, foley, low tension bed. No cartoon pops, boings or bells.

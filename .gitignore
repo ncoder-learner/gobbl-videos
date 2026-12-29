@@ -13,3 +13,8 @@ kit/_*.html
 kit/__pycache__/
 out/
 tts/sherpa*
+
+*.flac
+*.mp3
+neal-voice/
+.neal-voice/
