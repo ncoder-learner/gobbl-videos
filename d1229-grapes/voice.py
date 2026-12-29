@@ -1,5 +1,5 @@
 import sys;sys.path.insert(0,'kit')
-from neal import narrate
+from voice import narrate
 T,d=narrate('d1229-grapes/',[("Get under the table.",.1),("It's almost midnight, and you've got twelve grapes.",.1),("Every time the clock goes, you eat one. That's the luck.",.15),("You know who made this huge? Grape farmers.",.15),("It was nineteen oh nine, and they had way too many grapes.",.3),("Wait, where'd mine go?",.9)],tail=.9)
 for l in T:print(l['s'],l['e'],' '.join(w['w'] for w in l['words']))
 print(d)

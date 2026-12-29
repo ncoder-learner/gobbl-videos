@@ -72,13 +72,16 @@ Do this in every video:
 
 ## Look and voice, set by Neal on Dec 28. Overrides older style advice
 He said the reels feel cheap, the voice does not sound right, and everything is too cartoony. Applies to every new video:
-0. MAIN VOICE since Dec 28, 5:39 PM: Neal's own cloned voice, his skill `neal-voice`. Load that skill first, then use `kit/neal.py`, which writes voice.wav and timing.json. It replaces sid 7 as the narrator in every new video: quizzes, puzzles, wild cards, and a storyteller line in skits.
-   - Write 6 to 18 words a line, the way a teenager talks, with contractions. Speed and pauses are already set in `kit/neal.py`, copied from Neal's own recording: about 22 percent silence, 0.27 to 0.55 seconds between sentences, longest before a punchline, most commas with no pause. Never add your own even pauses between lines. A quiz countdown is the only extra hold. He also said the tone sounded weird, because the skill's own script switches between 3 recordings from line to line. So never call the skill's `speak.py` directly for a video. `kit/neal.py` uses the full model, one tone and the whole script in one go. Tone 1 until he picks another. The first line still has to be a job for the viewer.
-   - It cannot shout, whisper or laugh, and one or two word lines come out rough. So shouts, one word gags and other characters stay with the voices in point 1. Doug is always sid 6.
-   - Never ship a line flagged CHECK THIS LINE or a match under 0.6. Do not pitch shift it or process it again before the mix.
-   - THIS REPO IS PUBLIC. Never commit his recordings, prompts, the skill folder or any voice audio. Never make the voice say something about real people, or claims Neal has not made. Videos only.
-   - If the skill or its model download is missing in a run, finish the video with sid 7 and say so in the final message.
-1. Other voices: use `kit/st.py`, Supertonic, `say(text, sid, speed, steps)`. Voices 0 to 4 are women, 5 to 9 are men. Neal picked these on Dec 28: sid 7 for casual everyday lines, narrators, quizzes and Max. Sid 6 for serious or dramatic lines and Doug's deadpan. Sid 1 for Zoe, he has not judged that one. No pitch shifting, no `fx`, no Kokoro acting pass. Speed 1.0 to 1.2. Pattern: `d1229-doug/voice.py`, which also writes timing.json.
+0. MAIN VOICE since Dec 29, 11:10 AM. Neal said to stop using his own voice and use a good free one instead. Overrides every other voice note in this file and any skill that says otherwise.
+   - NEVER use the `neal-voice` skill or a clone of his voice in any Gobbl video, even though that skill's description says to use it for every video. Do not load it. It comes back only if Neal asks for it by name.
+   - The narrator is Supertonic 3, voice 7, through `kit/voice.py`. It is free, runs on this machine, and uses no tokens, account or website. If Neal picks another voice, change `sid` there and write it here.
+   - Use: `from voice import narrate` then `T, d = narrate('D/', [("line", extra_pause), (None, hold_seconds)], tail=.35)`. It writes voice.wav and timing.json with a start time for every word. Speed 1.06 is the default. Stay between 1.0 and 1.15. Fast cuts, not fast talking.
+   - It makes several takes, listens to each and keeps the best. Every line prints a percent. Never ship one marked CHECK THIS LINE. Reword it.
+   - Write lines the way a teenager talks, 3 to 18 words, with contractions. Say "one hundred", not "a hundred", which gets heard as 800.
+   - Real feeling: `<laugh>`, `<breath>` and `<sigh>` can go inside a line and never show in captions. At most one or two per video.
+   - No pitch shifting and no extra effects on the narrator. Kids and side characters may be shifted.
+   - Pattern: `d1229-kevin2/voice.py`.
+1. Other characters: use `say(text, sid, speed)` in `kit/voice.py`, or `kit/st.py`, the older Supertonic that Doug has always used, `say(text, sid, speed, steps)`. Voices 0 to 4 are women, 5 to 9 are men. Neal picked these on Dec 28: sid 7 for casual everyday lines, narrators, quizzes and Max. Sid 6 for serious or dramatic lines and Doug's deadpan. Sid 1 for Zoe, he has not judged that one. No pitch shifting, no `fx`, no Kokoro acting pass. Speed 1.0 to 1.2. Pattern: `d1229-doug/voice.py`, which also writes timing.json.
 2. Look: `d1229-doug` is the reference. Dark real rooms, one warm light, one cool light, soft blurred background, film grain, real materials. Human characters with small calm eyes. No googly eyes, no faces on food, no sunburst backgrounds, no confetti.
 3. Captions: plain white, 68px, up to 4 words, no thick outline, no bouncing.
 4. Sound: room tone, foley, low tension bed. No cartoon pops, boings or bells.
@@ -100,7 +103,7 @@ He said everything sounds AI. Do these in order before any voice is made:
 3. Mix lengths. A 2 word sentence next to a 12 word one. Leave some thoughts as fragments. "Nope. It's not."
 4. Use contractions and one or two real spoken words like okay, so, wait, nah. Not in every line.
 5. Cut anything that explains the joke, sums up, or sounds like an ad. No neat lists of three, no "not this, it's that", no hype.
-6. Run `python3 kit/human.py script.txt`. It must print PASS. `kit/neal.py` refuses scripts that fail. A pass is the minimum: read it out in your head once more and ask if a 16 year old would say it to a friend.
+6. Run `python3 kit/human.py script.txt`. It must print PASS. `kit/voice.py` refuses scripts that fail. A pass is the minimum: read it out in your head once more and ask if a 16 year old would say it to a friend.
 Example, before: "Which one of these is actually a berry, the strawberry or the banana?" After: "Okay wait, is a strawberry even a berry? Nope. It's not. But a banana is, I'm serious. So I got mad and looked up pumpkins, and those are berries too. Who's in charge of this?"
 
 ## Script rules from Neal
@@ -131,8 +134,8 @@ Best examples to copy the structure from, not the content:
 - `d1229-older`, `d1229-bagel` and `d1229-grapes`: the new look for quizzes, puzzles and stories. Real foods in `kit/pantry.js`, captions and grain in `kit/film.js` with `kit/film.html`, sound in `kit/foley.py`, Doug and friends in `kit/people.js`. `python3 kit/strip.py D` puts stills side by side.
 - `v12` quiz in 2D: `scene.js` + `kit/render.py`. `v14` elevator plus real Gobbl screens in `v14/ui`.
 Steps for folder D:
-1. Write `D/mkspec.py`, which writes `D/spec.json`. Voice am_fenrir, speed 1.15 to 1.3, `fx` for acting: range, shift, contour, emph, drive, gain.
-2. `python3 kit/audio.py D/spec.json tts D` makes voice.wav, mix.wav, timing.json.
+1. Write `D/voice.py` with `narrate` from `kit/voice.py`, see Look and voice point 0.
+2. `python3 D/voice.py` makes voice.wav and timing.json. The old `mkspec.py`, `kit/audio.py` and am_fenrir way is retired.
 3. `python3 asr/chk.py D/voice.wav`. If a word is misheard, respell or reword it and run again.
 4. `D/main.js` draws with `kit/lib3d.js`, `D/ov.js` draws captions, `D/page.html` loads both. Expose `window.draw(t)`.
 5. `D/sfx.py` writes `D/final.wav`: music, plus an effect on every cut and action. Voice stays clearly loudest. Never reuse the same track two days in a row.
