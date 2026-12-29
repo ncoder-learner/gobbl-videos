@@ -18,8 +18,11 @@ def narrate(D,items,pace=1.1,takes=4,tail=.35):
     for x,g in items:
         if x is None:T.append(dict(s=round(at,3),e=round(at+g,3),words=[]));out.append(np.zeros(int(g*SR)));at+=int(g*SR)/SR;continue
         l=j['lines'][k];k+=1;s,e=l['start'],l['finish'];q=a[int(s*SR):int(e*SR)].copy();f=int(.006*SR);q[:f]*=np.linspace(0,1,f);q[-f:]*=np.linspace(1,0,f)
-        W=[w for w in j['words'] if s-.02<=w['start']<e-.001]
+        # a word belongs to the line its middle falls in; spelling comes from the script when the counts agree
+        lo=(j['lines'][k-2]['finish']+s)/2 if k>1 else -1;hi=(e+j['lines'][k]['start'])/2 if k<len(j['lines']) else 1e9
+        W=[dict(w,start=max(s,w['start'])) for w in j['words'] if lo<=(w['start']+w['finish'])/2<hi]
         if len(W)!=len(x.split()):print('NOTE caption words',len(W),'of',len(x.split()),'in:',x)
+        if len(W)==len(x.split()):W=[dict(w,word=y) for w,y in zip(W,x.split())]
         T.append(dict(s=round(at,3),e=round(at+len(q)/SR,3),words=[dict(w=w['word'],s=round(at+w['start']-s,3),e=round(at+min(w['finish'],e)-s,3)) for w in W]))
         z=np.zeros(int(g*SR));out+=[q,z];at+=(len(q)+len(z))/SR
     dur=np.ceil((at+tail)*30)/30;v=np.concatenate(out);v=np.concatenate([v,np.zeros(max(0,int(dur*SR)-len(v)))])
