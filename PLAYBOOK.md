@@ -73,7 +73,7 @@ Do this in every video:
 ## Look and voice, set by Neal on Dec 28. Overrides older style advice
 He said the reels feel cheap, the voice does not sound right, and everything is too cartoony. Applies to every new video:
 0. MAIN VOICE since Dec 28, 5:39 PM: Neal's own cloned voice, his skill `neal-voice`. Load that skill first, then use `kit/neal.py`, which writes voice.wav and timing.json. It replaces sid 7 as the narrator in every new video: quizzes, puzzles, wild cards, and a storyteller line in skits.
-   - Write 6 to 18 words a line, the way a teenager talks, with contractions. Speed about 255 words a minute, Neal's pick, already set in `kit/neal.py`. He also said the tone sounded weird, because the skill's own script switches between 3 recordings from line to line. So never call the skill's `speak.py` directly for a video. `kit/neal.py` uses the full model, one tone and the whole script in one go. Tone 1 until he picks another. The first line still has to be a job for the viewer.
+   - Write 6 to 18 words a line, the way a teenager talks, with contractions. Speed and pauses are already set in `kit/neal.py`, copied from Neal's own recording: about 22 percent silence, 0.27 to 0.55 seconds between sentences, longest before a punchline, most commas with no pause. Never add your own even pauses between lines. A quiz countdown is the only extra hold. He also said the tone sounded weird, because the skill's own script switches between 3 recordings from line to line. So never call the skill's `speak.py` directly for a video. `kit/neal.py` uses the full model, one tone and the whole script in one go. Tone 1 until he picks another. The first line still has to be a job for the viewer.
    - It cannot shout, whisper or laugh, and one or two word lines come out rough. So shouts, one word gags and other characters stay with the voices in point 1. Doug is always sid 6.
    - Never ship a line flagged CHECK THIS LINE or a match under 0.6. Do not pitch shift it or process it again before the mix.
    - THIS REPO IS PUBLIC. Never commit his recordings, prompts, the skill folder or any voice audio. Never make the voice say something about real people, or claims Neal has not made. Videos only.
@@ -92,6 +92,16 @@ He said it still sounds AI, needs a faster pace, more things happening, more fun
 - At most 5 short spoken lines, 1 to 3 words each. Sound effects and pictures carry the joke. Less speech also hides the AI voice.
 - End on a blunt deadpan line after the biggest moment, then loop straight into frame 1.
 - Pattern: `d1229-doug5`. `d1229-doug` is the slow 16 second version he did not like, use it only for its characters and lighting.
+
+### Humanize every script, set by Neal on Dec 28. Applies to every voice and to captions
+He said everything sounds AI. Do these in order before any voice is made:
+1. Say what happens in plain words, like texting a friend. Then cut a third of it.
+2. Give it a person: a reaction, an opinion or a small complaint. "So I got mad and looked it up." Small joke reactions are fine. Never invent facts, and never make up serious claims about Neal's life.
+3. Mix lengths. A 2 word sentence next to a 12 word one. Leave some thoughts as fragments. "Nope. It's not."
+4. Use contractions and one or two real spoken words like okay, so, wait, nah. Not in every line.
+5. Cut anything that explains the joke, sums up, or sounds like an ad. No neat lists of three, no "not this, it's that", no hype.
+6. Run `python3 kit/human.py script.txt`. It must print PASS. `kit/neal.py` refuses scripts that fail. A pass is the minimum: read it out in your head once more and ask if a 16 year old would say it to a friend.
+Example, before: "Which one of these is actually a berry, the strawberry or the banana?" After: "Okay wait, is a strawberry even a berry? Nope. It's not. But a banana is, I'm serious. So I got mad and looked up pumpkins, and those are berries too. Who's in charge of this?"
 
 ## Script rules from Neal
 - Frame 1 and the first line must be something crazy that stops a scroll. The first word starts at 0.0 seconds.
