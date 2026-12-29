@@ -1,9 +1,9 @@
 """Narration in Neal's own voice through his neal-voice skill. Writes <D>voice.wav (48 kHz) and <D>timing.json.
-from neal import narrate;  narrate(D, [("line text", gap_after), (None, hold_seconds), ...], pace=1.1, takes=4)
+from neal import narrate;  narrate(D, [("line text", gap_after), (None, hold_seconds), ...], pace=.82, takes=4)
 The skill and its recordings live outside this repo. This repo is public: never copy them in here."""
 import glob,json,os,subprocess,sys,tempfile
 import numpy as np,soundfile as sf,scipy.signal as ss
-def narrate(D,items,pace=1.1,takes=4,tail=.35):
+def narrate(D,items,pace=.82,takes=4,tail=.35):
     c=glob.glob('/root/.claude/skills/**/neal-voice/scripts/speak.py',recursive=True)
     if not c:raise SystemExit('neal-voice skill not found. Load the skill neal-voice first, then try again.')
     py=os.path.expanduser('~/.neal-voice/env/bin/python')

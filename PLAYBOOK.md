@@ -73,7 +73,7 @@ Do this in every video:
 ## Look and voice, set by Neal on Dec 28. Overrides older style advice
 He said the reels feel cheap, the voice does not sound right, and everything is too cartoony. Applies to every new video:
 0. MAIN VOICE since Dec 28, 5:39 PM: Neal's own cloned voice, his skill `neal-voice`. Load that skill first, then use `kit/neal.py`, which writes voice.wav and timing.json. It replaces sid 7 as the narrator in every new video: quizzes, puzzles, wild cards, and a storyteller line in skits.
-   - Write 6 to 18 words a line, the way a teenager talks, with contractions. Pace 1.05 to 1.12. The first line still has to be a job for the viewer.
+   - Write 6 to 18 words a line, the way a teenager talks, with contractions. Pace 0.82, about 210 words a minute. Neal said 1.1 was too fast on Dec 28, so ignore the skill's faster advice. Keep the video fast with quick cuts and fewer words, not fast talking. The first line still has to be a job for the viewer.
    - It cannot shout, whisper or laugh, and one or two word lines come out rough. So shouts, one word gags and other characters stay with the voices in point 1. Doug is always sid 6.
    - Never ship a line flagged CHECK THIS LINE or a match under 0.6. Do not pitch shift it or process it again before the mix.
    - THIS REPO IS PUBLIC. Never commit his recordings, prompts, the skill folder or any voice audio. Never make the voice say something about real people, or claims Neal has not made. Videos only.
