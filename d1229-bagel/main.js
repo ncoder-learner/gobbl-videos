@@ -1,0 +1,62 @@
+import {T,cl,p,io,out,back,mix,bump,seed,rnd,V,world,M,mesh,sph,ell,cT,tube,shot} from '../kit/lib3d.js';
+import {noise,inst,RB,prof} from '../kit/pantry.js';
+import PATH from './path.json';
+const L=window.TM.lines,s=i=>L[i].s,e=i=>L[i].e,w=(i,j)=>L[i].words[j].s,DUR=window.TM.dur,PI=Math.PI;
+const {R,S,cam,sun,hemi,rim}=world({sh:5,sun:1,env:.2,hemi:.1,exp:1.1});
+S.background=new T.Color(0x0a0806);S.fog=new T.Fog(0x0c0906,12,30);S.environmentIntensity=.22;hemi.color.set(0x4a5a80);hemi.groundColor.set(0x2a160a);
+// ---------- bakery before sunrise, out of focus
+const blur=cT(1024,1024,x=>{x.fillStyle='#24170e';x.fillRect(0,0,1024,1024);x.filter='blur(18px)';x.fillStyle='#4a2e1a';for(const y of[210,430,650])x.fillRect(0,y,1024,34);seed(5);for(const y of[210,430,650])for(let i=0;i<9;i++){x.fillStyle=['#8a5424','#6e3d18','#a86c30'][i%3];x.beginPath();x.ellipse(60+i*115,y-34,48,34+rnd()*14,0,0,7);x.fill()}x.fillStyle='#ff9a3a';x.fillRect(700,720,250,120);x.fillStyle='#ffd07a';x.fillRect(740,745,170,60);x.fillStyle='#27466e';x.fillRect(40,20,210,130);x.filter='blur(9px)';for(const[a,b,r]of[[330,90,26],[560,70,30],[800,95,26]]){x.fillStyle='#ffc878';x.beginPath();x.arc(a,b,r,0,7);x.fill()}x.filter='none'});
+const bg=mesh(new T.PlaneGeometry(13,13),new T.MeshBasicMaterial({map:blur,fog:false,color:0xffffff,toneMapped:false}),S,0,1.2,-5);bg.castShadow=bg.receiveShadow=false;
+const wood=cT(1024,1024,x=>{x.fillStyle='#6a4526';x.fillRect(0,0,1024,1024);seed(4);for(let i=0;i<1700;i++){x.strokeStyle=`rgba(${40+rnd()*90|0},${22+rnd()*46|0},10,${.1+rnd()*.22})`;x.lineWidth=.6+rnd()*2.4;const y=rnd()*1024;x.beginPath();x.moveTo(0,y);x.bezierCurveTo(340,y+rnd()*16-8,680,y+rnd()*16-8,1024,y);x.stroke()}});
+const TY=-1.62;mesh(new RB(11,.3,6,3,.08),M(0xffffff,{map:wood,roughness:.5,clearcoat:.2}),S,0,TY-.15,.4);
+seed(17);inst(sph(.03,8,6),M(0xe9d3a4,{roughness:.6}),150,S,(o,i)=>{o.position.set((rnd()-.5)*5,TY+.015,(rnd()-.5)*3.4+.9);o.rotation.y=rnd()*6;o.scale.set(.7,.4,1.2)});
+// ---------- bagel built from two cut halves that really fit together. al(th) is the angle of the cut
+const RR=1,r0=.42;const rad=(th,ph)=>{const x=(RR+r0*Math.cos(ph))*Math.cos(th),y=(RR+r0*Math.cos(ph))*Math.sin(th),z=r0*Math.sin(ph);return r0*(1-.012+.022*noise(x*2.2,y*2.2,z*2.2)+.006*noise(x*9,y*9,z*9))};
+const pt=(th,ph,q)=>{const c=RR+q*Math.cos(ph);return[c*Math.cos(th),c*Math.sin(th),q*Math.sin(ph)]};
+const cA=new T.Color(),cB=new T.Color();const crustC=(x,y,z,th,ph)=>{let u=.55+.35*Math.sin(ph)*.6+.28*noise(x*1.6,y*1.6,z*1.6)+.12*noise(x*7,y*7,z*7);return cA.set(0xdb9a4a).lerp(cB.set(0x7a3812),cl(u)).clone()};
+const crustM=M(0xffffff,{vertexColors:true,roughness:.36,clearcoat:.4,clearcoatRoughness:.35}),crumbT=cT(512,512,x=>{x.fillStyle='#f3e0b4';x.fillRect(0,0,512,512);seed(12);for(let i=0;i<1500;i++){const a=1+rnd()*rnd()*8;x.fillStyle=rnd()<.6?`rgba(190,140,70,${.15+rnd()*.3})`:`rgba(255,246,220,${.3+rnd()*.4})`;x.beginPath();x.ellipse(rnd()*512,rnd()*512,a,a*.7,rnd()*3,0,7);x.fill()}});crumbT.wrapS=crumbT.wrapT=T.RepeatWrapping;const crumbM=M(0xffffff,{map:crumbT,bumpMap:crumbT,bumpScale:2.5,roughness:.85,side:T.DoubleSide});
+function half(al){const G=new T.Group(),n=240,m=26,k=10;const mk=(cnt,f,mat,uv)=>{const P=[],N=[],C=[],U=[],I=[];for(let i=0;i<=n;i++)for(let j=0;j<=cnt;j++){const o=f(i/n*2*PI,j/cnt);P.push(...o.p);if(o.c){C.push(o.c.r,o.c.g,o.c.b)}U.push(i/n*9,j/cnt*1.2);if(i<n&&j<cnt){const a=i*(cnt+1)+j,b=a+cnt+1;I.push(a,b,a+1,a+1,b,b+1)}}const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(P,3));if(C.length)g.setAttribute('color',new T.Float32BufferAttribute(C,3));g.setAttribute('uv',new T.Float32BufferAttribute(U,2));g.setIndex(I);g.computeVertexNormals();return mesh(g,mat,G)};
+ const crust=mk(m,(th,v)=>{const ph=al(th)+v*PI,q=rad(th,ph),P=pt(th,ph,q);return{p:P,c:crustC(...P,th,ph)}},crustM);
+ // smooth normals across the seam: use the torus normal bent by the lumps
+ {const N=crust.geometry.attributes.normal;for(let i=0;i<=n;i++)for(let j=0;j<=m;j++){const th=i/n*2*PI,ph=al(th)+j/m*PI,h=.01,a=V(...pt(th+h,ph,rad(th+h,ph))).sub(V(...pt(th-h,ph,rad(th-h,ph)))),b=V(...pt(th,ph+h,rad(th,ph+h))).sub(V(...pt(th,ph-h,rad(th,ph-h))));const q=a.cross(b).normalize();if(q.dot(V(Math.cos(ph)*Math.cos(th),Math.cos(ph)*Math.sin(th),Math.sin(ph)))<0)q.negate();N.setXYZ(i*(m+1)+j,q.x,q.y,q.z)}}
+ crustM.side=T.DoubleSide;
+ mk(k,(th,v)=>{const a=al(th),q=mix(rad(th,a),-rad(th,a+PI),v);return{p:pt(th,a,q)}},crumbM);
+ return G}
+const SD=(()=>{seed(23);const a=[];for(let i=0;i<620;i++)a.push([rnd()*2*PI,(rnd()+rnd())/2*2*PI*.8+.2*PI*.5-.1*PI,rnd()*6.28,rnd()]);return a})();
+function seeds(G,al){const mine=SD.filter(q=>{let d=(q[1]-al(q[0]))%(2*PI);if(d<0)d+=2*PI;return d<PI});const kinds=[[0xf2dfb0,[.036,.02,.06]],[0x17130f,[.021,.021,.021]],[0xf7f3ea,[.03,.026,.034]],[0xb98238,[.06,.015,.036]]];kinds.forEach(([c,z],h)=>{const l=mine.filter((q,i)=>Math.floor(q[3]*1000)%4==h);inst(h==2?new T.IcosahedronGeometry(1,0):sph(1,9,7),M(c,{roughness:.5}),l.length,G,(o,i)=>{const q=l[i],P=pt(q[0],q[1],rad(q[0],q[1])+.006),N=V(Math.cos(q[1])*Math.cos(q[0]),Math.cos(q[1])*Math.sin(q[0]),Math.sin(q[1]));o.position.set(...P);o.quaternion.setFromUnitVectors(V(0,1,0),N).multiply(new T.Quaternion().setFromAxisAngle(V(0,1,0),q[2]));o.scale.set(...z)})})}
+const pair=al=>{const G=new T.Group(),H=[al,t=>al(t)+PI].map(f=>{const g=half(f);seeds(g,f);G.add(g);return g});S.add(G);return{G,H}};
+const TW=pair(t=>t),FL=pair(()=>0);          // full twist, and the boring flat cut
+// ---------- knife. Blade lies along local +x (toward the bagel middle), edge faces local +y (cutting direction)
+const K=new T.Group();S.add(K);{const sh=new T.Shape();sh.moveTo(-1.02,-.2);sh.lineTo(1.0,-.2);sh.lineTo(1.0,.17);sh.quadraticCurveTo(-.3,.19,-1.02,-.12);sh.closePath();const g=new T.ExtrudeGeometry(sh,{depth:.018,bevelEnabled:true,bevelSize:.012,bevelThickness:.012,bevelSegments:2,curveSegments:30});g.translate(0,0,-.009);mesh(g,M(0xdfe5ec,{metalness:.95,roughness:.2}),K);const h=mesh(new RB(1.15,.25,.13,4,.06),M(0x1b1613,{roughness:.45,clearcoat:.4}),K,1.62,-.05,0);for(const x of[1.3,1.62,1.94]){const q=mesh(new T.CylinderGeometry(.03,.03,.14,14),M(0xc8ccd2,{metalness:.9,roughness:.25}),K,x,-.05,0);q.rotation.x=PI/2}mesh(new RB(.1,.33,.15,3,.03),M(0xb9bec6,{metalness:.9,roughness:.3}),K,1.05,-.03,0)}
+// put the knife inside the cut at angle th, turned by ph
+const kn=new T.Matrix4(),WM=new T.Matrix4();const knife=(par,th,ph,back_=0,out_=0)=>{const er=V(Math.cos(th),Math.sin(th),0),x=er.clone().multiplyScalar(Math.cos(ph)).add(V(0,0,Math.sin(ph))),y=V(-Math.sin(th),Math.cos(th),0),z=x.clone().cross(y),o=er.clone().addScaledVector(y,-back_).addScaledVector(x,out_);kn.makeBasis(x,y,z).setPosition(o);par.updateMatrixWorld(true);WM.multiplyMatrices(par.matrixWorld,kn);WM.decompose(K.position,K.quaternion,K.scale)};
+// the open slit behind the blade
+const fill=new T.PointLight(0xffd9a8,22,14,1.5);fill.position.set(1.5,1.5,5.5);S.add(fill);
+const slitM=M(0x2a1206,{roughness:1,side:T.DoubleSide}),slit=[0,1].map(()=>mesh(new T.BufferGeometry(),slitM,S));const cream=M(0xf3dfae,{roughness:.8}),slitI=[0,1].map(()=>mesh(new T.BufferGeometry(),cream,S));
+slit.concat(slitI).forEach(q=>{q.castShadow=false;q.frustumCulled=false});const drawSlit=(al,a0,a1,on)=>{slit.forEach(q=>q.visible=on&&a1-a0>.02);if(!on||a1-a0<=.02)return;for(let h=0;h<2;h++){const P=[...Array(40)].map((_,i)=>{const th=mix(a0,a1,i/39),ph=al(th)+h*PI;return V(...pt(th,ph,rad(th,ph)-.006))});tube(P,()=>.024,120,8,slit[h].geometry);}};
+// little ring timer
+const RC=document.createElement('canvas');RC.width=RC.height=256;const RX=RC.getContext('2d');const tim=document.createElement('canvas');tim.width=tim.height=220;tim.style.cssText='position:absolute;left:430px;top:875px;width:220px;height:220px';document.querySelector('#x').append(tim);const TX=tim.getContext('2d');const timer=(f,n)=>{TX.clearRect(0,0,220,220);if(f==null)return;TX.lineWidth=15;TX.lineCap='round';TX.strokeStyle='#ffffff30';TX.beginPath();TX.arc(110,110,86,0,7);TX.stroke();TX.strokeStyle='#ffb45a';TX.beginPath();TX.arc(110,110,86,-PI/2,-PI/2+2*PI*Math.max(.001,1-f));TX.stroke();TX.fillStyle='#fff';TX.font='700 96px B';TX.textAlign='center';TX.textBaseline='middle';TX.fillText(n,110,116)};
+seed(3);const CR=[...Array(40)].map(()=>{const q=mesh(new T.IcosahedronGeometry(.02+.025*rnd(),0),M(0xd9a45c,{roughness:.9}),S);q.o=[rnd()-.5,rnd(),rnd()-.5,rnd()];return q});const crumbs=(t,t0,c)=>CR.forEach(q=>{const u=t-t0-q.o[3]*.12;q.visible=u>0&&u<1.1;q.position.set(c[0]+q.o[0]*2.4*u*2,c[1]+(1.5+2*q.o[1])*u-6*u*u,c[2]+q.o[2]*2*u+.4*u);q.rotation.set(u*9,u*7,0)});
+const pose=(H,d)=>{const k=cl(d/.06,0,PATH.length-1.001),i=Math.floor(k),f=k-i,a=PATH[i],b=PATH[i+1],v=a.map((x,j)=>mix(x,b[j],f)),ax=V(v[3],v[4],v[5]),an=ax.length();H.position.set(v[1],-v[0],v[2]);H.quaternion.setFromAxisAngle(an>1e-6?ax.divideScalar(an):V(1,0,0),an)};
+const C1=s(1)+.05,CH=s(2)-.05,TW0=s(3)+.35,TW1=e(3)+.30,PL=s(4)-.02,Q=s(6)-.05;window.TS={C1,CH,TW0,TW1,PL,Q};
+window.draw=t=>{
+ let c,lk,fov=34,roll=0;TW.G.visible=FL.G.visible=false;K.visible=true;timer(null);let sl=[x=>0,0,0,false],par=TW.G;slit.concat(slitI).forEach(q=>q.visible=false);crumbs(-9,0,[0,0,0]);
+ const y0=TY+RR+r0,hit=(h,a)=>t>h?a*Math.exp(-(t-h)*9)*Math.sin((t-h)*75):0;TW.H.forEach(h=>{h.position.set(0,0,0);h.quaternion.identity()});FL.H.forEach(h=>{h.position.set(0,0,0);h.quaternion.identity()});
+ if(t<CH){// hook: the knife is already sawing at the top
+  TW.G.visible=true;TW.G.position.set(0,y0,0);TW.G.rotation.set(-.12,.32+.35*Math.sin(t*1.1),0);const sw=.42*Math.sin(t*15);const dn=t<C1?mix(-.35,-.62,cl(t/C1)):mix(-.62,-.74,cl((t-C1)/1));knife(TW.G,PI*.5+dn,.1,.0,sw);K.position.y+=.14+(t>e(1)?1.0*io(cl((t-e(1))/.25)):0);K.position.z+=.02;
+  c=[mix(.5,.1,cl(t/2.5)),y0+.15,mix(5.6,6.7,out(cl(t/.9)))];lk=[0,y0+.05,0];if(t>s(1)){const u=t-s(1);c[2]=mix(6.7,6.0,cl(u/2.2));roll=.02*Math.sin(u*2)}
+  const h0=e(1),f=cl((t-h0)/(CH-h0));if(t>h0)timer(f,Math.max(1,3-Math.floor(f*3)))}
+ else if(t<s(3)-.05){// the boring flat cut
+  par=FL.G;FL.G.visible=true;const u=t-CH;FL.G.position.set(0,y0,0);FL.G.rotation.set(-.1,1.12,0);const q=back(cl((u-.18)/.4))*.36;FL.H[0].position.z=q;FL.H[1].position.z=-q;FL.H[0].rotation.y=.18*q/.36;FL.H[1].rotation.y=-.18*q/.36;const kk=cl(u/.2);knife(FL.G,-PI*.5,0,0,0);K.position.set(.1,mix(y0+1.9,TY-1.2,kk),.1);K.visible=u<.2;crumbs(t,CH+.16,[0,y0+.6,0]);c=[mix(.2,-.3,cl(u/1.6)),y0+.35,mix(6.6,6.0,cl(u/1.6))];lk=[0,y0,0];roll=hit(CH+.16,.05)}
+ else if(t<PL){// one cut that turns all the way over
+  TW.G.visible=true;const f=cl((t-TW0)/(TW1-TW0)),g=io(f)*.35+f*.65,th=PI*.5+g*2*PI,sw=.13*Math.sin(t*21);TW.G.position.set(0,y0,0);const ry=.25*Math.sin(t*1.3);TW.G.rotation.set(-.28,ry-.15,0);if(t<TW0){const b=out(cl((t-s(3)+.05)/(TW0-s(3))));knife(TW.G,PI*.5-.5*(1-b),PI*.5,.0,sw);K.position.z+=1.2*(1-b)}else{knife(TW.G,th,th,.05,sw);K.visible=f<1||t<TW1+.1}
+  sl=[x=>x,PI*.5,th,t>TW0];const a=.4*Math.sin((t-TW0)*.8);c=[a*2.2,y0+.45,mix(6.4,5.5,cl((t-s(3))/3))];lk=[0,y0,0]}
+ else{// pull it apart along a path where the pieces never touch
+  TW.G.visible=true;const u=t-PL,qq=t>=Q;const pu=out(cl((u-.12)/.95));let d=1.08*pu;K.visible=false;if(qq){const v=t-Q;d=1.08*(1-io(cl(v/.55)))}
+  pose(TW.H[1],0);pose(TW.H[0],d);const lift=mix(0,.95,cl(d/1.08));TW.G.position.set(-.12*d,y0+lift*.9,0);TW.G.rotation.set(mix(-.28,-.35,pu),mix(-.15,.5,pu)+.35*Math.sin(u*1.5)*cl(d),mix(0,.1,pu)+.07*Math.sin(u*3.1)*cl(d));crumbs(t,PL+.12,[0,y0+.3,.3]);
+  c=[.2*Math.sin(u),y0+.5,mix(5.6,8.3,out(cl(u/.8)))];lk=[0,mix(y0,y0+.42,pu),0];roll=hit(PL+.12,.04);
+  if(t>s(5)&&!qq){const v=t-s(5);c[2]=mix(8.3,7.7,io(cl(v/.7)));lk[1]=y0+.5}
+  if(qq){const v=t-Q;c[2]=mix(6.2,5.9,cl(v/3));lk[1]=y0;TW.G.position.set(0,y0,0);TW.G.rotation.set(-.12,.5*Math.sin(v*1.1),0);const f=cl((v-.55)/2.0),th=PI*.5+f*2*PI;K.visible=v>.35;const sw=.13*Math.sin(t*21);knife(TW.G,th,PI*.5+f*PI,.05,sw);sl=[x=>PI*.5+(x-PI*.5)/2,PI*.5,th,v>.6];if(v>2.7){K.position.y+=2.2*io(cl((v-2.7)/.5))}}}
+ drawSlit(...sl);for(const q of slit.concat(slitI)){q.position.copy(par.position);q.quaternion.copy(par.quaternion)}
+ sun.color.set(0xffc88c);sun.intensity=2.5;sun.position.set(-4.5,6.5,6);sun.target.position.set(0,-.2,0);rim.color.set(0x6aa4ff);rim.intensity=3.2;rim.position.set(5,3.5,-4);rim.target.position.set(0,-.2,0);
+ shot(cam,c,lk,fov,roll);R.render(S,cam);window.film(t,{top:1420})};

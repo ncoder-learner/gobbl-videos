@@ -128,6 +128,7 @@ Example, before: "Which one of these is actually a berry, the strawberry or the 
 Best examples to copy the structure from, not the content:
 - `v10` poodle what if, 3D character, chaos, voice acting. `v8` flamingo.
 - `v11` donut count up with physics. `v13` two character skit.
+- `d1229-older`, `d1229-bagel` and `d1229-grapes`: the new look for quizzes, puzzles and stories. Real foods in `kit/pantry.js`, captions and grain in `kit/film.js` with `kit/film.html`, sound in `kit/foley.py`, Doug and friends in `kit/people.js`. `python3 kit/strip.py D` puts stills side by side.
 - `v12` quiz in 2D: `scene.js` + `kit/render.py`. `v14` elevator plus real Gobbl screens in `v14/ui`.
 Steps for folder D:
 1. Write `D/mkspec.py`, which writes `D/spec.json`. Voice am_fenrir, speed 1.15 to 1.3, `fx` for acting: range, shift, contour, emph, drive, gain.
