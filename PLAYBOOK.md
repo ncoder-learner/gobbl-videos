@@ -84,7 +84,7 @@ He said the reels feel cheap, the voice does not sound right, and everything is 
 4. Sound: room tone, foley, low tension bed. No cartoon pops, boings or bells.
 5. Quizzes can stay, with realistic food in the same lighting instead of cartoon food.
 6. New main format, from a Short his brother liked, youtube.com/shorts/3Dr3TowVe4U, 7.4M views in 4 days when checked: a group of friends in a disaster, one clueless friend who ruins it in deadpan, and everyone screams his name at the end. Ours is Doug, orange beanie, who eats something he should not. Always about food. Same friends every time: Max with the party hat or dark curly hair, Zoe with long dark hair, Doug. Never use the original channel's characters, names, scenes, lines or Roblox look.
-7. These scenes render slowly, up to 20 minutes. Run `finish.sh` in the background and wait for it.
+7. These scenes render slowly, up to 20 minutes. Follow Slow renders under How to build one.
 
 ### Pace for skits, set by Neal on Dec 28 after the 16 second Doug cut. Overrides the 12 to 25 second length rule
 He said it still sounds AI, needs a faster pace, more things happening, more funny moments, about 4 seconds of fast stuff.
@@ -137,8 +137,14 @@ Steps for folder D:
 4. `D/main.js` draws with `kit/lib3d.js`, `D/ov.js` draws captions, `D/page.html` loads both. Expose `window.draw(t)`.
 5. `D/sfx.py` writes `D/final.wav`: music, plus an effect on every cut and action. Voice stays clearly loudest. Never reuse the same track two days in a row.
 6. Stills: `python3 kit/shoot3d.py D s 0,1.2,3` or `python3 kit/render.py D/scene.js D --stills 0,1.2,3`. LOOK at them. Check at least 15 moments. Fix clipped text, empty backgrounds, ugly hands, captions over the subject.
-7. `bash finish.sh D "Output name"` renders, joins and runs the quality gate. Run it in the foreground in pieces under 10 minutes, or in the background while polling the log.
+7. `bash finish.sh D "Output name"` renders, joins and runs the quality gate. Follow Slow renders below.
 8. Look at `D/sheet.jpg`. A PASS from the script is not enough. Ask: would a stranger stop on frame 1? Is every second doing something? If not, fix it or drop the video.
+
+### Slow renders
+- Run every full render in the background. While it runs, do work that needs little CPU, such as the next video's fact checks, script and scene code. If nothing is left to do, wait for it.
+- Only one full render at a time. The machine had 2 cores on Dec 29 and `finish.sh` already runs 2 render processes, so a second render slows both.
+- Fix problems at the stills stage, because stills take seconds and a full render takes minutes. Take many times in one `shoot3d.py` call instead of one call per still.
+- Still run every check, including all the stills, `asr/chk.py` and `qa.py`. Never lower the resolution or frame rate, or skip a check, to save time.
 
 ## Captions
 Instagram: one curious line that does not spoil it, a blank line, a "send this to the friend who" line that fits, a blank line, 5 hashtags ending in #gobbl. YouTube title under 90 characters, curious, ends with #shorts. No em dashes. No parentheses.
