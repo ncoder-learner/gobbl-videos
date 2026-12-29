@@ -445,7 +445,7 @@
   "idea": "Cake bomb, Doug eats the wire and the timer, 5 seconds, 9 gags",
   "hook": "Bomb!",
   "folder": "d1229-doug5",
-  "posted": "SCHEDULED Instagram Dec 29 9:30 (Buffer). Slot taken. YouTube 9:30 is free.",
+  "posted": "SCHEDULED Instagram Dec 29 9:30 (Buffer), YouTube Dec 29 9:30 (Metricool). Slots taken.",
   "sources": [],
   "note": "First video in the new look. Cut from 16 to 5 seconds on Neal's request. Compare its graph with d1227-berry.",
   "test": "A",
@@ -461,7 +461,7 @@
   "idea": "Which one's older: fried cheese stick or burger, popcorn or the pyramids, chocolate or coffee",
   "hook": "Which one's older?",
   "folder": "d1229-older",
-  "posted": null,
+  "posted": "SCHEDULED Instagram Dec 29 12:30 (Buffer). Slot taken.",
   "trend": "Mozzarella sticks, 17M views on the top video, https://www.risingtrends.co/blog/viral-tiktok-recipes",
   "sources": [
    "https://en.wikipedia.org/wiki/Mozzarella_sticks",
@@ -471,7 +471,7 @@
    "https://www.pbs.org/food/stories/history-coffee"
   ],
   "note": "End answer: chocolate. Cacao use about 5,300 years ago in Ecuador, coffee is roughly 1,000 years old at most. The 1393 recipe is fried cheese sticks in batter, not modern mozzarella sticks, so the video says cheese stick.",
-  "caption": "The cheese stick is from the Middle Ages 🧀🍔\n\nSend this to the friend who's always so sure. Chocolate or coffee, comment your pick 👇\n\n#foodquiz #foodhistory #mozzarellasticks #braintest #gobbl"
+  "caption": "One of these is from the Middle Ages 🧀🍔\n\nSend this to the friend who's always so sure. Chocolate or coffee, comment your pick 👇\n\n#foodquiz #foodhistory #mozzarellasticks #braintest #gobbl"
  },
  {
   "date": "2026-12-29",
@@ -482,7 +482,7 @@
   "idea": "You're under the table with 12 grapes at 11:59 and a hand keeps stealing them. It's Doug",
   "hook": "Get under the table.",
   "folder": "d1229-grapes",
-  "posted": null,
+  "posted": "SCHEDULED Instagram Dec 29 15:30 (Buffer). Slot taken.",
   "trend": "12 grapes under the table, https://trendrundown.com/x/new-years-eve-tiktok-trends",
   "sources": [
    "https://en.wikipedia.org/wiki/Twelve_Grapes",
@@ -500,13 +500,13 @@
   "idea": "Cut one bagel into two linked rings with one twisting cut. Ends unanswered on a half twist, answer 1 piece",
   "hook": "Cut this bagel into a chain.",
   "folder": "d1229-bagel",
-  "posted": null,
+  "posted": "SCHEDULED Instagram Dec 29 19:00 (Buffer), YouTube Dec 29 19:30 (Metricool, because Buffer refused). Slots taken.",
   "sources": [
    "https://georgehart.com/bagel/bagel.html",
    "own computation, d1229-bagel/unlink.py: the two halves slide apart with no overlap and stay linked"
   ],
   "note": "End answer: 1 piece. A half twist makes a Mobius cut, so the bagel stays in one piece.",
-  "caption": "One cut. No glue. It's a chain 🥯⛓️\n\nSend this to the friend who thinks they're smart. Half a twist, how many pieces? Comment your number 👇\n\n#foodquiz #braintest #riddle #bagel #gobbl"
+  "caption": "One cut. No glue. Can you make it a chain? 🥯⛓️\n\nSend this to the friend who thinks they're smart. Half a twist, how many pieces? Comment your number 👇\n\n#foodquiz #braintest #riddle #bagel #gobbl"
  },
  {
   "date": "2026-12-28",
