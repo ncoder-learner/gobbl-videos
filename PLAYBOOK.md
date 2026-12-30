@@ -23,6 +23,7 @@ One run at about 4 AM Phoenix does the whole day: trend research, all videos, th
 - YouTube: the best video through Buffer at 19:30, and at least 24 hours after the last Buffer YouTube post. The 9:30 video also goes to YouTube at 9:30 through Metricool, while fewer than 18 posts were published there this calendar month.
 - Mix while CONVERT is paused: 3 REACH and 1 BRIDGE.
 ### PAUSED since Dec 30, 11:21 AM
+Neal deleted the old AI reels from Instagram on Dec 30 around 11:48 AM and chose not to restore them. Their numbers live only in history.json and LEARNINGS.md, so never delete those rows and never repost the videos.
 Neal agreed to stop all test posts on Gobbl. Never post a test video to gobblofficial again. Tests start only after he makes a separate Instagram account and connects it to Buffer. Move the dates below to the day he connects it. Read LEARNINGS.md before every video and update it after every result.
 
 ### ONE CHANGE TEST, set by Neal on Dec 30. Starts with the Dec 31 run and ends Jan 10. Overrides the TEST PHASE below, the four slots above and the YouTube lines above
