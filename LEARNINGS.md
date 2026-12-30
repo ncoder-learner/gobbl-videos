@@ -47,7 +47,7 @@ Hook about a person or an argument in second 0, never the app. Tension until abo
 Launch videos must need no friends on camera, no face and no begging anyone. Before pitching, check his older plans so an old idea is not sold as new.
 
 ## Launch idea under discussion
-"Apple rejected my app N times." Real rejection messages on screen, fast, each one a small cliffhanger, ending on the approval. Rough cut exists in d1230-apple with his real status history. True dates: submitted and rejected Nov 18, back in Nov 28, rejected Dec 11, back in Dec 12, rejected Christmas Day, back in Dec 26. Waiting on the approval screenshot. Post only after approval and his go.
+"Apple rejected my app N times." Real rejection messages on screen, fast, each one a small cliffhanger, ending on the approval. Rough cut exists in d1230-apple with his real status history. True dates: submitted and rejected Nov 18, back in Nov 28, rejected Dec 11, back in Dec 12, rejected Christmas Day, back in Dec 26. Part 1 ends on "still waiting for review. idk", which was Neal's idea, so it can go out before approval once he says go. Part 2 is the approval.
 
 ## Still unknown, to test on the separate account
 Look, voice or no voice, ending on an answer or a question, and most of all real footage against animation.
