@@ -7,6 +7,15 @@ Written Dec 30, 2026 from 36 Instagram reels, Dec 23 to 29: 66,218 views, 535 li
 3. Views and shares come from different videos. Cut puzzles: median 4,821 views, 0.06 shares per 1,000. What if and friend test videos: about 1,300 to 1,500 median, about 2.9 shares per 1,000. Puzzles get watched alone. Jokes and tests about friends get sent.
 4. Opening on the app dies. "I built a food photo app" had 84.6% skip and 158 views. September said the same: feature demos were the worst on both platforms.
 
+## Donut reel, the best video, read from Neal's Instagram insights on Dec 30
+21,137 views, 12,543 viewers, 13 s average watch on a 14 s video, 29.9% skip, 72 likes, 2 shares, 5 saves, 1 comment, 1 repost, 0 follows. 90.6% of views from the Reels tab, 8.4% Explore.
+Retention read off the graph by eye, about 2 points of error: 1 s 92%, 2 s 82, 3 s 74, 4 s 71, 5 s 67, 6 s 64, end 55. Berry was 91, 77, 63, 55, 50 and ended on 34.
+- The first second was the same as berry. The gap opens in seconds 2 to 4, when the viewer is working on the puzzle and no answer has come yet. Berry gave its first answer at 1.1 s.
+- After 6 s it lost only about 9 points in 8 seconds. About 1.7 views per person, so people rewatched.
+- Instagram lists what drives reach in this order: skip rate, share rate, like rate, save rate, repost rate, comment rate.
+- A low skip is needed but not enough. The cake quiz had 26.5% and stopped at 2,050 views. Do not promise views from skip rate alone.
+- 12,543 people and not one follow. A puzzle gives nobody a reason to care who made it. Every launch video must make the maker or the app part of the story.
+
 ## Likely, not proven
 5. A task in the first second beats a claim. Pick one of two foods had the lowest skips, 26.5 and 26.7%.
 6. Neal's own story beats features. "I have a problem with food (so I built an app)" got 1,368 on YouTube and "POV: You forgot your Claude" 1,230 on Instagram with 74.8% completion.
