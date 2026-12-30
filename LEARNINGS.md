@@ -16,6 +16,14 @@ Retention read off the graph by eye, about 2 points of error: 1 s 92%, 2 s 82, 3
 - A low skip is needed but not enough. The cake quiz had 26.5% and stopped at 2,050 views. Do not promise views from skip rate alone.
 - 12,543 people and not one follow. A puzzle gives nobody a reason to care who made it. Every launch video must make the maker or the app part of the story.
 
+## 4 cut pizza against donut, from Neal's insights on Dec 30
+Pizza: 7,219 views, 4,495 viewers, 12 s average on 14 s, 31.0% skip, 24 likes, 0 shares, 2 saves, 0 comments, 2 reposts, 1 follow. Retention by eye: 91, 79, 73, 68, 65, 62 at 1 to 6 s, 52 at the end. About 1.6 views per person. Almost all views came in the first day, then it went flat.
+- Its curve is the donut's curve, 1 to 3 points lower the whole way. Yet donut got about 3 times the views. Nothing in these numbers explains that gap. Small differences, being the second one of its kind, timing or luck could each be the reason. Do not invent one.
+- So the shape is repeatable and the size is not. Target curve for any video: 90+ at 1 s, 80 at 2, 73 at 3, 65 at 5, 50+ at the end. Hit it, then expect anything from about 2,000 to 20,000.
+- Judge a video on its curve, not its views. One hit or one flop proves nothing.
+- Together, 17,038 viewers gave 1 follow and 2 shares.
+- A reel is finished after about a day. Read results at 24 hours.
+
 ## Likely, not proven
 5. A task in the first second beats a claim. Pick one of two foods had the lowest skips, 26.5 and 26.7%.
 6. Neal's own story beats features. "I have a problem with food (so I built an app)" got 1,368 on YouTube and "POV: You forgot your Claude" 1,230 on Instagram with 74.8% completion.
