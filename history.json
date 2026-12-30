@@ -636,13 +636,13 @@
  },
  {
   "date": "2026-12-30",
-  "format": "launch, true story, no voice",
-  "idea": "Apple rejected my app, real rejection screenshots on a phone, ends on the approval",
-  "hook": "apple rejected my app",
+  "format": "launch, true story, narrator",
+  "idea": "Apple rejected my app 3 times, real status history, ends on still waiting for review. Ending was Neal's idea.",
+  "hook": "apple rejected my app on christmas",
   "folder": "d1230-apple",
-  "posted": "ROUGH CUT WITH PLACEHOLDERS. Never post before Apple approves and Neal says go.",
+  "posted": "Instagram, Dec 30 2026 about 2:06 pm Phoenix, Neal approved. Not on YouTube.",
   "sources": [],
-  "note": "Edit build.py, put real screenshots in d1230-apple/shots, delete the rejections that did not happen. No invented rejections."
+  "note": "Part 2 is Apple's answer, yes or no. Real screenshots only."
  },
  {
   "date": null,
