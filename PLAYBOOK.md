@@ -132,6 +132,7 @@ Best examples to copy the structure from, not the content:
 - `v10` poodle what if, 3D character, chaos, voice acting. `v8` flamingo.
 - `v11` donut count up with physics. `v13` two character skit.
 - `d1229-older`, `d1229-bagel` and `d1229-grapes`: the new look for quizzes, puzzles and stories. Real foods in `kit/pantry.js`, captions and grain in `kit/film.js` with `kit/film.html`, sound in `kit/foley.py`, Doug and friends in `kit/people.js`. `python3 kit/strip.py D` puts stills side by side.
+- `d1230-eggs`, `d1230-steaks`, `d1230-fire` and `d1230-crab`: eggs that crack, a pan with a minute counter, fire, and a talking crab. Copy the parts, not the ideas. In a blast or soot gag, char only clothes, hair and food. Never darken a character's face.
 - `v12` quiz in 2D: `scene.js` + `kit/render.py`. `v14` elevator plus real Gobbl screens in `v14/ui`.
 Steps for folder D:
 1. Write `D/voice.py` with `narrate` from `kit/voice.py`, see Look and voice point 0.

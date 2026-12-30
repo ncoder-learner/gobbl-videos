@@ -350,13 +350,14 @@
   "folder": "d1228-ends",
   "posted": "SCHEDULED Dec 28: Instagram 12:00 (Buffer), YouTube 12:00 (Metricool). Slot taken.",
   "note": "Opening redone Dec 27 so the viewer rates in second 0. No app name, no link.",
-  "ig_views": 294,
+  "ig_views": 661,
   "shares": 0,
-  "avg_watch_s": 7.4,
-  "likes": 5,
+  "avg_watch_s": 8.45,
+  "likes": 12,
   "comments": 1,
-  "stats_from": "Buffer numbers, last refreshed Dec 28 at 15:43 Phoenix. Less than 7 hours old then, too early to judge",
-  "yt_views": 4
+  "stats_from": "Buffer numbers, last refreshed Dec 29 at 15:51 Phoenix, about 28 hours after posting",
+  "yt_views": 4,
+  "watched_pct": 68
  },
  {
   "date": "2026-12-28",
@@ -366,7 +367,14 @@
   "hook": "Oysters. Love, or nope?",
   "folder": "d1228-couch",
   "posted": "Instagram Dec 28 19:04 (Buffer). YouTube failed in Buffer on Dec 28, retried for Dec 29 14:30 (Metricool).",
-  "note": "Opening redone Dec 28, now 8.5 seconds. Compare sends against d1228-ends."
+  "note": "Opening redone Dec 28, now 8.5 seconds. Compare sends against d1228-ends.",
+  "ig_views": 279,
+  "shares": 0,
+  "avg_watch_s": 7.35,
+  "likes": 2,
+  "comments": 0,
+  "watched_pct": 86,
+  "stats_from": "Buffer numbers, last refreshed Dec 29 at 15:51 Phoenix, about 21 hours after posting"
  },
  {
   "date": "2026-12-27",
@@ -416,12 +424,13 @@
    "https://www.mcgill.ca/oss/node/6843"
   ],
   "note": "End answer: watermelon. A cherry is a stone fruit. Two huge foods, first twist at 1.1 seconds. Compare the graph with d1227-melon and d1227-meatball. RESULT after 3 h: 91% left at 1 s, 77% at 2, 63% at 3, 55% at 4, 34% at the end. Best measured hook so far.",
-  "ig_views": 325,
+  "ig_views": 490,
   "shares": 0,
-  "avg_watch_s": 8.3,
-  "likes": 3,
+  "avg_watch_s": 8.58,
+  "likes": 4,
   "comments": 0,
-  "stats_from": "Buffer numbers, last refreshed Dec 28 at 15:43 Phoenix. Less than 7 hours old then, too early to judge"
+  "stats_from": "Buffer numbers, last refreshed Dec 29 at 15:51 Phoenix, about 30 hours after posting",
+  "watched_pct": 77
  },
  {
   "date": "2026-12-28",
@@ -437,7 +446,14 @@
    "no facts claimed in the video"
   ],
   "note": "No puzzle left open. Compare the first 3 seconds with d1227-melon and d1227-berry. Uploaded at 11:02 with Buffer upload_asset and a direct PUT, after Neal allowed uploads.buffer.com and said to try it. upload_client_file had failed 4 times with code -32021. Stats on Dec 29 at 4 AM were taken 11 minutes after posting, so no numbers yet.",
-  "caption": "Shh. One loud bite and it's over 🐉🤫\n\nSend this to the friend who opens snacks in the movie theater.\n\n#silentfoodchallenge #foodhumor #dragon #funnyanimation #gobbl"
+  "caption": "Shh. One loud bite and it's over 🐉🤫\n\nSend this to the friend who opens snacks in the movie theater.\n\n#silentfoodchallenge #foodhumor #dragon #funnyanimation #gobbl",
+  "ig_views": 241,
+  "shares": 0,
+  "avg_watch_s": 8.97,
+  "likes": 6,
+  "comments": 0,
+  "watched_pct": 48,
+  "stats_from": "Buffer numbers, last refreshed Dec 29 at 15:51 Phoenix, about 17 hours after posting"
  },
  {
   "date": "2026-12-29",
@@ -450,7 +466,14 @@
   "note": "First video in the new look. Cut from 16 to 5 seconds on Neal's request. Compare its graph with d1227-berry.",
   "test": "A",
   "slot": "9:30",
-  "testing": "First Doug skit, 5 seconds"
+  "testing": "First Doug skit, 5 seconds",
+  "ig_views": 375,
+  "shares": 0,
+  "avg_watch_s": 5.04,
+  "likes": 4,
+  "comments": 0,
+  "watched_pct": 99,
+  "stats_from": "Buffer numbers, last refreshed Dec 29 at 15:51 Phoenix, about 6 hours after posting, too early to judge. Watched 99% of its length on average"
  },
  {
   "date": "2026-12-29",
@@ -471,7 +494,14 @@
    "https://www.pbs.org/food/stories/history-coffee"
   ],
   "note": "End answer: chocolate. Cacao use about 5,300 years ago in Ecuador, coffee is roughly 1,000 years old at most. The 1393 recipe is fried cheese sticks in batter, not modern mozzarella sticks, so the video says cheese stick. Re-voiced Dec 29 before posting: Supertonic 3 voice 7 through kit/voice.py, not Neal.",
-  "caption": "One of these is from the Middle Ages 🧀🍔\n\nSend this to the friend who's always so sure. Chocolate or coffee, comment your pick 👇\n\n#foodquiz #foodhistory #mozzarellasticks #braintest #gobbl"
+  "caption": "One of these is from the Middle Ages 🧀🍔\n\nSend this to the friend who's always so sure. Chocolate or coffee, comment your pick 👇\n\n#foodquiz #foodhistory #mozzarellasticks #braintest #gobbl",
+  "ig_views": 1634,
+  "shares": 1,
+  "avg_watch_s": 7.54,
+  "likes": 11,
+  "comments": 0,
+  "watched_pct": 71,
+  "stats_from": "Buffer numbers, last refreshed Dec 29 at 15:51 Phoenix, about 3 hours after posting, too early to judge"
  },
  {
   "date": "2026-12-29",
@@ -489,7 +519,14 @@
    "https://www.cbsnews.com/news/new-years-grapes-tradition-spain-under-table"
   ],
   "note": "Growers in Alicante spread it in 1909 after a huge harvest. It existed since at least 1895, so the video says made this huge, not invented. Doug's line is sid 6. Re-voiced Dec 29 before posting: Supertonic 3 voice 7 through kit/voice.py, not Neal.",
-  "caption": "Somebody's eating your grapes. Watch the plate 🍇👀\n\nSend this to who you're spending midnight with.\n\nGrapes are a choking risk for little kids, so cut theirs up.\n\n#12grapes #newyearseve #doug #foodhumor #gobbl"
+  "caption": "Somebody's eating your grapes. Watch the plate 🍇👀\n\nSend this to who you're spending midnight with.\n\nGrapes are a choking risk for little kids, so cut theirs up.\n\n#12grapes #newyearseve #doug #foodhumor #gobbl",
+  "ig_views": 9,
+  "shares": 0,
+  "avg_watch_s": 2.72,
+  "likes": 0,
+  "comments": 0,
+  "watched_pct": 18,
+  "stats_from": "Buffer numbers, last refreshed Dec 29 at 15:51 Phoenix, 19 minutes after posting, says nothing yet"
  },
  {
   "date": "2026-12-29",
@@ -517,6 +554,75 @@
   "posted": "SCHEDULED Dec 29 17:15: Instagram (Buffer), YouTube (Metricool). Extra slot, asked for by Neal.",
   "sources": [],
   "note": "Second cut. Neal asked for Gobbl in it, faster pace, more jokes. A kid bites Kevin and rates his leg 2/10 on Gobbl, a raccoon gives 10/10. Opening cuts at 0.8 and 1.7 s. 21.6 s. Re-voiced Dec 29 before posting: Supertonic 3 voice 7 through kit/voice.py, not Neal."
+ },
+ {
+  "date": "2026-12-30",
+  "format": "REACH pick quiz",
+  "test": "B",
+  "slot": "9:30",
+  "testing": "A pick you can watch with your own eyes, instead of a history question",
+  "idea": "Which egg is raw: spin test, then stop and let go, then one egg floats and one sinks",
+  "hook": "Which egg is raw?",
+  "folder": "d1230-eggs",
+  "posted": "MADE, NOT SCHEDULED",
+  "trend": "Egg Santa Short, 8.1M, https://www.youtube.com/shorts/ntRP8fMn6Y8",
+  "sources": [
+   "https://www.jpl.nasa.gov/edu/teach/activity/planetary-egg-wobble-and-newtons-first-law/",
+   "https://extension.unl.edu/statewide/lincolnmcpherson/egg-floats-still-fresh/"
+  ],
+  "note": "End answer: the floating egg is older. Air gets in as an egg ages, so the air pocket grows. Floating means old, not always bad.",
+  "caption": "Which egg is raw? You've got one second 🥚\n\nSend this to the friend who always guesses wrong. Floating one or sinking one, which is older? Comment it 👇\n\n#foodquiz #eggs #braintest #kitchenscience #gobbl"
+ },
+ {
+  "date": "2026-12-30",
+  "format": "REACH impossible puzzle",
+  "test": "C",
+  "slot": "12:30",
+  "testing": "A cooking task with a minute counter instead of a cutting task",
+  "idea": "Cook 3 steaks in 3 minutes, the pan fits 2 and each side needs a minute. Ends unanswered on 5 steaks, answer 5 minutes",
+  "hook": "Cook three steaks in three minutes.",
+  "folder": "d1230-steaks",
+  "posted": "MADE, NOT SCHEDULED",
+  "trend": "Wrong steak TikTok, 5.5M, https://www.tiktok.com/@flowcookofficial/video/7722355018887613709",
+  "sources": [
+   "https://mathsisfun.com/puzzles/toast.html",
+   "own computation, a search over every order: 3 steaks 3 minutes, 5 steaks 5 minutes"
+  ],
+  "note": "End answer: 5 minutes. 5 steaks have 10 sides and the pan cooks 2 sides a minute. Order that works: 1 and 2, 3 and 4, 5 and 1, 2 and 3, 4 and 5.",
+  "caption": "The pan only fits two 🥩\n\nSend this to the friend who runs the grill. How long for five steaks? Comment your number 👇\n\n#steak #riddle #braintest #foodquiz #gobbl"
+ },
+ {
+  "date": "2026-12-30",
+  "format": "REACH Doug skit",
+  "test": "A",
+  "slot": "15:30",
+  "testing": "Second Doug skit, new disaster, same length and pace",
+  "idea": "Cookies on fire, Doug drinks the fire bucket through a straw",
+  "hook": "Fire!",
+  "folder": "d1230-fire",
+  "posted": "MADE, NOT SCHEDULED",
+  "trend": "Cookie baking gone wrong, 12.6M, https://www.tiktok.com/@jknee534/video/7722583996135214350",
+  "sources": [],
+  "note": "No facts claimed. After the blast only clothes, hair and cookies are charred, never the faces.",
+  "caption": "Doug. That was the fire bucket. 🔥🪣\n\nTag the friend who'd ask for ice 👇\n\n#doug #foodhumor #bakingfail #animation #gobbl"
+ },
+ {
+  "date": "2026-12-30",
+  "format": "REACH wild card, trend",
+  "test": "D",
+  "slot": "19:00",
+  "testing": "A search with a punchline, no question at the end",
+  "idea": "Find the crab in a crab rangoon. It's dyed fish, and the crab is eating one because there's no crab in it",
+  "hook": "Find the crab.",
+  "folder": "d1230-crab",
+  "posted": "MADE, NOT SCHEDULED",
+  "trend": "Homemade crab rangoon, 872K in half a day, https://www.tiktok.com/@jaskam_/video/7724040933842504991",
+  "sources": [
+   "https://www.tastingtable.com/1797013/does-crab-rangoon-have-real-crab",
+   "https://en.wikipedia.org/wiki/Crab_Rangoon"
+  ],
+  "note": "Some places do use real crab, so the video says most places and the caption says some use the real thing. Crab's line is sid 6.",
+  "caption": "We looked everywhere 🦀\n\nSend this to the friend who orders these every single time. Some places do use real crab, does yours?\n\n#crabrangoon #takeout #foodfacts #foodhumor #gobbl"
  },
  {
   "date": null,
