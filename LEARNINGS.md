@@ -38,14 +38,16 @@ Friends in Neal's group chat: slop, floods the account, hard to understand voice
 - Instagram's head says watch time, likes per reach and sends per reach matter most, and sends matter more for people who do not follow you.
 
 ## The launch recipe
-Hook about a person or an argument in second 0, never the app. Tension until about second 5. The app settles it on screen for 3 to 5 seconds, clear enough that a stranger can say what Gobbl does. End on something to send to a friend. 12 to 15 seconds. Real footage: hands, food, phone, friends. Neal does not want his face shown.
+Hook about a person or an argument in second 0, never the app. Tension until about second 5. The app settles it on screen for 3 to 5 seconds, clear enough that a stranger can say what Gobbl does. End on something to send to a friend. 12 to 15 seconds. Real material: his own screens, messages, food and hands. No friends on camera, no face.
 
-## Five launch ideas, only with real footage and people who said yes
-1. "My friend called this the worst advertising ever." Show the real message, then show what the app does in 5 seconds, then his real reaction to trying it.
-2. A friend introduces the app: "My friend built an app and I'm forcing him to explain it in 10 seconds." Friend on camera, Neal only as a voice and hands.
-3. Two friends rate the same meal without seeing each other's score, then flip the phones. The gap is the joke.
-4. "My friends said they'd never photograph their food." Show the one who caved, or be honest that nobody did.
-5. "We have not agreed on one food in 4 years." Two real tier lists side by side, the biggest fight is the ending.
+## Never pitch these again, Neal rejected them on Dec 30
+- Filming friends: two people rating the same food, flipping phones, duel reactions, a friend introducing or reviewing the app. It was already in his September plan and he will not do it.
+- "My friend called this the worst advertising ever, so I made him try it." He called it corny.
+- Any narrator line that sounds like a commercial.
+Launch videos must need no friends on camera, no face and no begging anyone. Before pitching, check his older plans so an old idea is not sold as new.
+
+## Launch idea under discussion
+"Apple rejected my app N times." Real rejection messages on screen, fast, each one a small cliffhanger, ending on the approval. Needs the true number and real screenshots from Neal. Not agreed yet.
 
 ## Still unknown, to test on the separate account
 Look, voice or no voice, ending on an answer or a question, and most of all real footage against animation.
