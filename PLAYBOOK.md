@@ -22,6 +22,25 @@ One run at about 4 AM Phoenix does the whole day: trend research, all videos, th
 - Instagram slots: 9:30, 12:30, 15:30, 19:00. Four videos, one per slot. A slot counts as taken if a post is already within 60 minutes of it. Make only as many videos as there are free slots.
 - YouTube: the best video through Buffer at 19:30, and at least 24 hours after the last Buffer YouTube post. The 9:30 video also goes to YouTube at 9:30 through Metricool, while fewer than 18 posts were published there this calendar month.
 - Mix while CONVERT is paused: 3 REACH and 1 BRIDGE.
+### ONE CHANGE TEST, set by Neal on Dec 30. Starts with the Dec 31 run and ends Jan 10. Overrides the TEST PHASE below, the four slots above and the YouTube lines above
+Neal's words: use these videos as research, change something in each new video and learn what works, so launch videos can use it. He feels four a day is flooding the account with slop.
+- TWO videos a day, Instagram only, at 12:30 and 19:00. Do not fill 9:30 or 15:30. Two good ones or one good one, never filler.
+- YouTube is off. On Dec 30 Metricool refused with "Metricool Free accounts can temporarily publish 4 YouTube videos a month" and Buffer refuses YouTube on the free plan. Do not schedule there until Neal says it is back.
+- Every video is the same base: a food puzzle with one giant food, one task, a wrong answer, then the right one. That is the only format that ever broke out: 21,120, 7,219, 2,423 and 2,296 views. New puzzle each time, answer proven. No Doug, no wild cards, no skits.
+- Each day's two videos are a pair, A and B. They differ in ONE thing only. Same length, voice, look, pace and kind of puzzle otherwise. Two days per question, and swap the slots on day two so time of day does not decide it.
+| Days | Question | A | B |
+|---|---|---|---|
+| Dec 31, Jan 1 | Look | bright and clean like d1226-donutcuts | dark cinematic like d1229-bagel |
+| Jan 2, 3 | Voice | narrator | no voice, big text and real sounds |
+| Jan 4, 5 | Length | 6 to 8 seconds | 13 to 15 seconds |
+| Jan 6, 7 | Ending | closes with the answer | ends on an unanswered question |
+| Jan 8, 9 | Gobbl | no Gobbl | a Gobbl rating is the joke in the middle, no app screen, no download line |
+- After each question, the winner becomes the default for all later videos.
+- Judge at 24 hours or later, on average watch time divided by length first, then shares per 1,000 views. Views come last, because the same format has swung from 2,296 to 21,120. A wins only if both A videos beat both B videos. Otherwise write "no clear winner" and keep the old way. Never call a guess a finding.
+- In history.json write: test question, side A or B, slot, watched percent, shares per 1,000, views, hours since posting.
+- The run's last message opens with the test table so far, in plain words.
+- On Jan 10 write RESULTS.md: what won, what was a tie, and 5 launch scripts for real Gobbl videos that use only what won. If Neal says Apple approved it earlier, write it that day.
+
 ### TEST PHASE, set by Neal on Dec 28. Runs until he says Taste Match is live, about Jan 11. Overrides the REACH and BRIDGE mix
 Goal: find out which kinds of video pull views, so launch week uses only proven ones. No BRIDGE videos, no Taste Match, no download lines.
 Four formats, one of each per day, and move each to a different slot every day so time of day does not decide the winner:
