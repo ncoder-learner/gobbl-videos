@@ -635,6 +635,16 @@
   "caption": "We looked everywhere 🦀\n\nSend this to the friend who orders these every single time. Some places do use real crab, does yours?\n\n#crabrangoon #takeout #foodfacts #foodhumor #gobbl"
  },
  {
+  "date": "2026-12-30",
+  "format": "launch, true story, no voice",
+  "idea": "Apple rejected my app, real rejection screenshots on a phone, ends on the approval",
+  "hook": "apple rejected my app",
+  "folder": "d1230-apple",
+  "posted": "ROUGH CUT WITH PLACEHOLDERS. Never post before Apple approves and Neal says go.",
+  "sources": [],
+  "note": "Edit build.py, put real screenshots in d1230-apple/shots, delete the rejections that did not happen. No invented rejections."
+ },
+ {
   "date": null,
   "format": "rejected idea",
   "idea": "cow ate only motor oil"
