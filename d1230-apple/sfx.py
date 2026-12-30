@@ -37,4 +37,6 @@ for i,c in enumerate(C):
         for f,g in((130.8,.5),(196,.4),(261.6,.35),(329.6,.32),(392,.2)):q=tt(2.6);put(np.sin(2*np.pi*f*q+.3*np.sin(2*np.pi*f*2*q))*np.minimum(1,q*14)*np.exp(-q*1.1),t,g*.17)
         hit(t,.45)
     if k=='icon':q=tt(.5);put(np.sin(2*np.pi*784*q)*np.exp(-q*8)+.6*np.sin(2*np.pi*1175*q)*np.exp(-q*7),t,.08)
-o=np.tanh(verb(S)*1.3);f=int(.12*SR);o[-f:]*=np.linspace(1,0,f);sf.write(D+'final.wav',o,SR);print('ok',np.abs(o).max())
+v,_=sf.read(D+'voice.wav');v=np.pad(v,(0,max(0,N-len(v))))[:N]
+w=np.convolve(np.abs(v),np.ones(9600)/9600,'same');duck=1-.55*np.clip(w/.03,0,1)   # effects drop under the voice
+o=np.tanh(verb(S)*.62*duck+v*1.5);f=int(.12*SR);o[-f:]*=np.linspace(1,0,f);sf.write(D+'final.wav',o,SR);print('ok',np.abs(o).max())
