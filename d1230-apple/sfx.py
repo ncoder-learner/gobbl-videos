@@ -13,19 +13,23 @@ def hit(at,g):q=tt(.9);put(np.sin(2*np.pi*(44*q+7*(1-np.exp(-q*26))))*np.exp(-q*
 def key(at,g):q=tt(.05);put(bp(ns(q),900,6500)*np.exp(-q*170)+np.sin(2*np.pi*210*q)*np.exp(-q*110)*.5,at,g)
 def whoosh(at,g,d=.3):q=tt(d);put(bp(ns(q),400,3600)*np.sin(np.pi*q/d)**2*(.4+.6*q/d),at,g)
 x=tt(N/SR);S+=bp(ns(x),40,260)[:N]*.010
-xm=next(c['t'] for c in C if c['bg']=='xmas')
+xm=next(c['t'] for c in C if c['cap'].startswith('dec 26'))
 # pulse that speeds up with the rejections and dies the second it goes quiet
 at=0;st=.5
 while at<xm-.15:
-    q=tt(.2);put(np.sin(2*np.pi*(52*q+3*(1-np.exp(-q*50))))*np.exp(-q*17),at,.34);q=tt(.04);put(bp(ns(q),6000,14000)*np.exp(-q*120),at+st/2,.05);st=.5-.24*min(1,at/6);at+=st
+    q=tt(.2);put(np.sin(2*np.pi*(52*q+3*(1-np.exp(-q*50))))*np.exp(-q*17),at,.34);q=tt(.04);put(bp(ns(q),6000,14000)*np.exp(-q*120),at+st/2,.05);st=.5-.24*min(1,at/10);at+=st
 n=0
 for i,c in enumerate(C):
     t=c['t'];e=C[i+1]['t'] if i+1<len(C) else T['dur'];k=c['k']
-    if k=='rej':hit(t,.42+.03*n);buzz(t+.02,min(.42,e-t-.06),.22);n+=1
-    if k=='wait':
-        for j in range(int((min(e,t+1.4)-t-.2)/.075)):key(t+.02+j*.075+rng.uniform(-.015,.015),rng.uniform(.10,.2))
-        whoosh(min(e,t+1.5)-.22,.10)
-    if k=='words':hit(t,.5);q=tt(e-t);put((np.sin(2*np.pi*55*q)+.5*np.sin(2*np.pi*58.3*q))*np.minimum(1,q*2)*np.minimum(1,(e-t-q)*12),t,.07)
+    if c['s']=='rej':hit(t,.42+.04*n);buzz(t+.02,min(.42,e-t-.06),.22);n+=1
+    if c['s']=='send':
+        for j in range(int((min(e,t+1.0)-t-.2)/.075)):key(t+.02+j*.075+rng.uniform(-.015,.015),rng.uniform(.10,.2))
+        whoosh(min(e,t+1.1)-.22,.10)
+    if k=='scroll':
+        for j in range(26):z=j/26;key(t+.1+1.35*z,.07+.05*np.sin(np.pi*z))
+        for z in(.12,.62,1.05):hit(t+z,.22)
+    if k=='why':
+        for j in range(5):hit(t+.12+j*.3,.24+.04*j);q=tt(.09);put(np.sin(2*np.pi*(520+40*j)*q)*np.exp(-q*45),t+.12+j*.3,.10)
     if k=='off':
         for j in range(2):q=tt(.03);put(bp(ns(q),1500,6000)*np.exp(-q*200),t+.25+j*.5,.09)
     if k=='buzz':buzz(t,.34,.30);buzz(t+.46,.30,.30)
